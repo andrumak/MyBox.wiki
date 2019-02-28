@@ -11,6 +11,7 @@
 **[SearchableEnum](https://github.com/Deadcows/MyBox/wiki/Attributes#searchableenum)** — Nice UI for enums with lots of elements<br />
 **[Separator](https://github.com/Deadcows/MyBox/wiki/Attributes#separator)** — Draw separator with or without title<br />
 
+---------
 
 ### ButtonMethod:
 You may apply this attribute to any method and this will appear in inspector as a button. <br />
