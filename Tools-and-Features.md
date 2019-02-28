@@ -1,9 +1,11 @@
-## [Tools and Features](https://github.com/Deadcows/MyBox/tree/master/Tools)
-#### 
+### [Sources](https://github.com/Deadcows/MyBox/tree/master/Tools)
+#### [AssetPressetPreprocessor](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#assetpressetpreprocessor) — Conditionally apply Presets to your assets on import
+#### [TimeTest](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#timetest) — Measure performance with simple api
+#### [Features](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#cleanup-empty-directories-and-autosave-features-and-some-hotkeys) — Cleanup Empty Directories, AutoSave featur, Hotkeys
 
 ### AssetPressetPreprocessor
 Tool to unleash true power of [Preset assets](https://docs.unity3d.com/Manual/Presets.html) and rid off of [AssetPostprocessor](https://docs.unity3d.com/ScriptReference/AssetPostprocessor.html) scripts. 
-1. Create some Presets! :)
+1. Create some Presets! :wink:
 2. Access this tool via "Tools/MyBox/Postprocess Preset Tool" menu item.
 3. First time accessed you'll see Save Folder Panel prompt to create AssetsPresetPostprocessBase asset.
 4. Either use menu item again or manually select this asset to access its inspector.
@@ -68,10 +70,23 @@ using (new TimeTest("Massive parenting"))
 
 ------
 
+## Cleanup Empty Directories and AutoSave features and some Hotkeys
+
+**Cleanup** feature will remove empty folders on save. No more pesky .meta files for empty folders in your vcs :raised_hands:
+
+**AutoSave** will save your scenes on Playmode. You'll be glad it's on, especially if Unity will crash a few times in a row
+
+**Toggle Inspector Lock** hotkey [Alt+Q] is with me for years. I don't know how I'd survive without it. It is SOOO EXHAUSTING to toggle inspector lock manually :weary:
+
+Both features located in "Tools/MyBox/" menu and may be disabled (enabled by default)
+
+![Features](https://habrastorage.org/webt/i7/v-/fx/i7v-fx8faf8knyeu9mjniczjasm.gif)
+
+------
+
+
 
 //TODO:
 ImageStringConverter
-AutoSaveFeature
-CleanEmptyDirectoriesFeature
+
 SerializedPropertyViewer
-ToggleLockHotkey
