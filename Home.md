@@ -1,1 +1,1 @@
-Welcome to the MyBox wiki!
+You're at home :pray:
