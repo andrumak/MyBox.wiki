@@ -18,6 +18,7 @@ Tool to unleash true power of [Preset assets](https://docs.unity3d.com/Manual/Pr
 
 
 ![AssetPressetPreprocessor](https://habrastorage.org/webt/qm/vz/oh/qmvzohmqienmum3ml0xbuxrngu4.gif)
+![AssetPressetPreprocessor2](https://habrastorage.org/webt/v0/yc/pz/v0ycpznhbu2lmxxa3tunpwjggc8.png)
 
 _note that Presets will apply **all** import settings and sometimes you'll don't want that. For example, you probably will want to keep SpriteBorder setting of your sprites. You able to exclude such properties through ConditionalPresetsBase inspector. SpriteBorder excluded by default. Push "Apply Excludes" button to update existing ConditionalPresets._
 
