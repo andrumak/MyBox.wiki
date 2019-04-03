@@ -3,36 +3,70 @@
 
 --------
 
-### GuidComponent
-Generates unique id no matter what (i.e. handles object duplication of prefab instances etc).
-Useful for Save Game systems
+### Guid Component
+Generates unique id no matter what (i.e. handles object duplication or prefab instances etc).<br />
+The most viable way to create Save Game System.
+
+![](https://habrastorage.org/webt/hf/o9/vc/hfo9vcbyso2n-9rkiizrpsffl5a.png)
 
 ------
 
-## SceneReference 
-Allows to refer to Scene asset in inspector and access scene via SceneName or SceneIndex
+### SceneReference 
+Allows to refer to Scene asset in inspector and access scene via SceneName or SceneIndex.
+
+![](https://habrastorage.org/webt/6i/ys/qp/6iysqpudyt-rycr_64r_3h4hkv0.gif)
 
 ------
 
-//ActiveStateOnStart
+### ActiveStateOnStart Component
+Toggles object active state on game start.<br />
+For instance, I use it with UI objects, to hide in editor and automatically show in playmode.
 
-//AnimationStateReference
+![](https://habrastorage.org/webt/rg/br/cz/rgbrczhjyut_umb8exzueemgrsi.png)
 
-//Billboard
+------
 
-//ButtonImageBased?
+### AnimationStateReference
+On object with Animator allows to assign specific AnimationClip
 
-//Cached?
+![](https://habrastorage.org/webt/u4/mn/if/u4mnifbnww6yywhzvoaaiz1u0zk.gif)
 
-//ColliderGizmo
+------
 
+### Billboard Component
+Object with this component will always face camera
+
+![](https://habrastorage.org/webt/cp/_f/wt/cp_fwtlr_7lktiihp4zci5x43tu.png)
+
+------
+
+### ColliderGizmo Component
+Draw gizmo for colliders. One of the most useful components in my collection! 
+
+![](https://habrastorage.org/webt/cy/7s/sm/cy7ssmqscqefqnydmdtwmitqutk.gif)
+
+------
+
+//TODO:
 //ColliderToMesh
 
-//FPSCounter
+------
+
+### FPSCounter
+Add this to any object on scene to draw FPS counter in playmode.<br /> 
+Allows to specify ui position and target framerate. Target Framerate is used to indicate current performance with color.
+
+![](https://habrastorage.org/webt/xm/4-/zy/xm4-zydcysok55n8w-js3g_cwau.png)
+
+------
 
 //MyDictionary
 
+------
+
 //Optional
+
+------
 
 //OptionalMinMax
 
