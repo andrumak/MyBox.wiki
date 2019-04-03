@@ -27,7 +27,9 @@ For instance, I use it with UI objects, to hide in editor and automatically show
 ------
 
 ### AnimationStateReference
-On object with Animator allows to assign specific AnimationClip
+On object with Animator allows to assign specific AnimationClip.<br />
+Comes with extension method for Animator:<br />
+`void Play(this Animator animator, AnimationStateReference state)`
 
 ![](https://habrastorage.org/webt/u4/mn/if/u4mnifbnww6yywhzvoaaiz1u0zk.gif)
 
@@ -60,29 +62,42 @@ Allows to specify ui position and target framerate. Target Framerate is used to 
 
 ------
 
-//MyDictionary
+### MyDictionary
+For now MyDictionary is not for inspector usage, but rather for caching.<br />
+I use it to preserve data in editor scripts on assembly reload.<br />
+`
+[Serializable]
+public class AgentAgeDictionary : MyDictionary<Agent, int> {}
+`
 
 ------
 
-//Optional
+### Optional and OptionalMinMax
+Namely OptionalFloat, Int, String, GameObject and Component with a simple way to create your own types:<br />
+`[Serializable] public class OptionalRigidBody : Optional<RigidBody> { }`
+
+OptionalMinMax, well, is for optionally set min and max float values
+
+![](https://habrastorage.org/webt/nn/kx/ve/nnkxvexvnho1autfxgnbt25xwii.gif)
+
 
 ------
-
-//OptionalMinMax
 
 //ParallelCoroutineGroup
 
 //Singleton
 
-//ToggleImageBased?
-
 //UIFollow
+
+//UIImageBasedButton
+
+//UIImageBasedToggle
 
 //UISizeBy
 
 //WaitForUnscaledSeconds?
 
-//    Editor Types    //
+### //    Editor Types    //
 
 //ConditionallyColoredGUIBlock
 
