@@ -1,5 +1,5 @@
 ### [Sources](https://github.com/Deadcows/MyBox/tree/master/Types)
-**[AssetPressetPreprocessor](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#assetpressetpreprocessor)** — Conditionally apply Presets to your assets on import<br />
+**[GuidComponent](https://github.com/Deadcows/MyBox/wiki/Types#guidcomponent)** — Generate unique and persistent IDs<br />
 
 --------
 
