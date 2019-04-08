@@ -1,17 +1,34 @@
 ### [Sources](https://github.com/Deadcows/MyBox/tree/master/Attributes)
+**[AutoProperty](https://github.com/Deadcows/MyBox/wiki/Attributes#autoproperty)** — Assign field automatically<br />
 **[ButtonMethod](https://github.com/Deadcows/MyBox/wiki/Attributes#buttonmethod)** — Display button in inspector<br />
 **[ConditionalField](https://github.com/Deadcows/MyBox/wiki/Attributes#conditionalfield)** — Conditionally display property in inspector, based on some other property value<br />
 **[DefinedValues](https://github.com/Deadcows/MyBox/wiki/Attributes#definedvalues)** — Display Dropdown with predefined values<br />
 **[DisplayInspector](https://github.com/Deadcows/MyBox/wiki/Attributes#displayinspector)** — Display one inspector inside of another<br />
 **[Tag, Layer, SpriteLayer](https://github.com/Deadcows/MyBox/wiki/Attributes#tag-layer-spritelayer)** — Dropdown with Tags, Layers or SpriteLayers<br />
 **[MinMaxRange and RangedFloat](https://github.com/Deadcows/MyBox/wiki/Attributes#minmaxrange-and-rangedfloat)** — Ranged sliders<br />
-**[MustBeAssigned](https://github.com/Deadcows/MyBox/wiki/Attributes#mustbeassigned)** — Automatically checks if field is assigned (not null / not empty / not default value) on Playmode<br />
+**[MustBeAssigned](https://github.com/Deadcows/MyBox/wiki/Attributes#mustbeassigned)** — Automatically checks if field is assigned<br />
 **[PositiveValueOnly](https://github.com/Deadcows/MyBox/wiki/Attributes#positivevalueonly)** — Prohibit values below zero<br />
 **[ReadOnly](https://github.com/Deadcows/MyBox/wiki/Attributes#readonly)** — Draw property with disabled GUI<br />
 **[SearchableEnum](https://github.com/Deadcows/MyBox/wiki/Attributes#searchableenum)** — Nice UI for enums with lots of elements<br />
 **[Separator](https://github.com/Deadcows/MyBox/wiki/Attributes#separator)** — Draw separator with or without title<br />
 
 ---------
+
+### AutoProperty:
+Automatically assign property on Scene Save event (works best with [AutoSave Feature!](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#cleanup-empty-directories-and-autosave-features-and-some-hotkeys))<br />
+Bind and cache components and arrays of components from child objects.<br />
+Allows to save some code time and gain bits of performance with absense of GetComponent calls<br />
+You'll get error message if there is no matching components.
+```c#
+[AutoProperty] public Rigidbody AbsentRB;
+[AutoProperty] public AudioManager AudioManager;
+[AutoProperty] public Collider[] ChildColliders;
+[AutoProperty] public GuidComponent[] ChildGuids;
+```
+![](https://habrastorage.org/webt/ku/a5/gd/kua5gdgcw-brlzu4q_oythqjcdk.gif)<br />
+![](https://habrastorage.org/webt/1t/ln/zs/1tlnzs6sxoejqx39flqd_zpvrhk.png)
+
+***
 
 ### ButtonMethod:
 You may apply this attribute to any method and this will appear in inspector as a button. <br />
