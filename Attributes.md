@@ -184,11 +184,7 @@ public float CurrentHealth;
 
 ### SearchableEnum:
 by incredible [Ryan Hipple](https://github.com/roboryantron/UnityEditorJunkie)
-```c#
-public float InitialHealth = 100;
-[ReadOnly]
-public float CurrentHealth;
-```
+
 ![SearchableEnum Example][SearchableEnum]
 
 [SearchableEnum]: https://user-images.githubusercontent.com/20144789/39614240-5e844c24-4f3c-11e8-998a-e0fbf969ddd4.gif "SearchableEnum Example"
