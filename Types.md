@@ -81,8 +81,12 @@ public class AgentAgeDictionary : MyDictionary<Agent, int> {}
 ------
 
 ### Optional and OptionalMinMax
-Namely OptionalFloat, Int, String, GameObject and Component with a simple way to create your own types:<br />
-`[Serializable] public class OptionalRigidBody : Optional<RigidBody> { }`
+You may use predefined Optional types like OptionalFloat, OptionalString or OptionalComponent etc.<br />
+Or create your own with one line of code: <br />
+`[Serializable] public class OptionalRigidBody : Optional<RigidBody> { }`<br />
+
+Some predefined Optional Types have static WithValue(T value) method to set default values from code:<br />
+`public OptionalKeyCode ResetGameKey = OptionalKeyCode.WithValue(KeyCode.P);`
 
 OptionalMinMax, well, is for optionally set min and max float values
 
