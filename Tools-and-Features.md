@@ -87,7 +87,44 @@ Both features located in "Tools/MyBox/" menu and may be disabled (enabled by def
 
 ------
 
+## IPrepare
 
+IPrepare is a way to cache some things and perform calculations on Edit time, not Play time.<br />
+I was inspired to make this one by [Playdead (creators of Limbo and Inside) 2016 talk](https://youtu.be/mQ2KTRn4BMI?t=696).
+They are using [PostProcessScene](https://docs.unity3d.com/ScriptReference/Callbacks.PostProcessSceneAttribute.html) to cache things on build time. I was eager to bring this idea to my projects but soon realised that it's handy to use freshly cached result on playmode right away. <br />
+To achieve this you may simply implement IPrepare on MonoBehaviour and every time you hit play Prepare() will be called automatically and changes (if any) will be saved to the scene <br />
+
+For instance, you want to find all Waypoints on scene and assign to your NPCs:
+```c#
+// Some relatively heavy calculation
+this.Waypoints = FindObhectsOfType<Waypoint>().Where(w => w.Agent.Name => this.Name).ToArray();
+```
+Surely you may put this in Awake, but if you are interested fast execution you'd like to put as much calculations as possible away from play time. The only thing you need to do now is to implement IPrepare.<br />
+
+You'll notice, that Prepare() method returns bool. This is because we need to know that something changed, otherwise we will save our scene every time we hit play. This check will require some little bit of extra work, but it totally worth it! Besides, MyBox provides several extension methods that'll help you with that:
+
+```c#
+public bool Prepare() 
+{
+// Conditional compilation is not required. 
+// No need to keep this code in build either :)
+#if UNITY_EDITOR 
+  var waypoints = FindObhectsOfType<Waypoint>().Where(w => w.Agent.Name => this.Name).ToArray();
+  // It's nice place to keep your checks/assertions too
+  if (waypoints.IsNullOrEmpty()) Debug.LogWarning("No waypoints found for agent " + this.Name, this);
+  // ContentsMatch is extension method for collections. Part of MyCollections.cs
+  if (!waypoints.ContentsMatch(this.Waypoints)) 
+  { 
+    _behaviors = behaviors;
+    return true;
+  }
+#endif
+  return false;
+}
+```
+
+
+------
 
 //TODO:
 ImageStringConverter
