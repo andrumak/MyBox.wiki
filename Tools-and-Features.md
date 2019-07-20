@@ -90,6 +90,9 @@ Both features located in "Tools/MyBox/" menu and may be disabled (enabled by def
 
 ## IPrepare
 
+#### _tldr; bool Prepare() is called on MonoBehaviours every time you enter playmode and marks component dirty + saves the scene if method returns true;_
+
+
 IPrepare is a way to cache some things and perform calculations on Edit time, not Play time.<br />
 I was inspired to make this one by [Playdead (creators of Limbo and Inside) 2016 talk](https://youtu.be/mQ2KTRn4BMI?t=696).
 They are using [PostProcessScene](https://docs.unity3d.com/ScriptReference/Callbacks.PostProcessSceneAttribute.html) to cache things on build time. I was eager to bring this idea to my projects but soon realised that it's handy to use freshly cached result on playmode right away. <br />
