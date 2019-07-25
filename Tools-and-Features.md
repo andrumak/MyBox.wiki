@@ -101,7 +101,7 @@ To achieve this you may simply implement IPrepare on MonoBehaviour and every tim
 For instance, you want to find all Waypoints on scene and assign to your NPCs:
 ```c#
 // Some relatively heavy calculation
-this.Waypoints = FindObhectsOfType<Waypoint>().Where(w => w.Agent.Name => this.Name).ToArray();
+this.Waypoints = FindObjectsOfType<Waypoint>().Where(w => w.Agent.Name => this.Name).ToArray();
 ```
 Surely you may put this in Awake, but if you are interested fast execution you'd like to put as much calculations as possible away from play time. The only thing you need to do now is to implement IPrepare.<br />
 
@@ -113,7 +113,7 @@ public bool Prepare()
 // Conditional compilation is not required. 
 // No need to keep this code in build either :)
 #if UNITY_EDITOR 
-  var waypoints = FindObhectsOfType<Waypoint>().Where(w => w.Agent.Name => this.Name).ToArray();
+  var waypoints = FindObjectsOfType<Waypoint>().Where(w => w.Agent.Name => this.Name).ToArray();
   // It's nice place to keep your checks/assertions too
   if (waypoints.IsNullOrEmpty()) Debug.LogWarning("No waypoints found for agent " + this.Name, this);
   // ContentsMatch is extension method for collections. Part of MyCollections.cs
