@@ -53,10 +53,13 @@ private string CollectColliders()
 
 ### ConditionalField:
 This attribute allows you to conditionally hide/show fields in inspector, based on some other field. <br /> 
+
 By default ConditionalField checks if "fieldToCheck" value is not null, not 0 and not empty.
 So basically it means "if something assigned to field A, show field B". <br />
-You may also specify "compareValue". Very handy to check for specific enum value.
+
+You may also specify "compareValue". Very handy to check for specific enum value. <br />
 Another option is "inverse". In case if you want to show field if other field is null or empty. <br />
+
 ```c#
 [Separator("GameObject / Component")]
 public Transform Target;
