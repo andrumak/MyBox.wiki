@@ -52,16 +52,33 @@ private string CollectColliders()
 ***
 
 ### ConditionalField:
+This attribute allows you to conditionally hide/show fields in inspector, based on some other field. <br /> 
+By default ConditionalField checks if "fieldToCheck" value is not null, not 0 and not empty.
+So basically it means "if something assigned to field A, show field B". <br />
+You may also specify "compareValue". Very handy to check for specific enum value.
+Another option is "inverse". In case if you want to show field if other field is null or empty. <br />
 ```c#
-public bool WanderAround;
-[ConditionalField("WanderAround")] public float WanderDistance = 5;
+[Separator("GameObject / Component")]
+public Transform Target;
+[ConditionalField(nameof(Target))]  public float TargetSpeed;
+[ConditionalField(nameof(Target), inverse:true)]  public float Speed;
 
-public AIState NextState = AIState.None;
-[ConditionalField("NextState", AIState.Idle)] public float IdleTime = 5;
+[Separator("Bool")]
+public bool Teleport;
+[ConditionalField(nameof(Teleport))] public float TeleportationDelay;
+
+[Separator("String")]
+public string Hello;
+[ConditionalField(nameof(Hello), "Hello")] public string HelloWorld = "World! :)";
+[ConditionalField(nameof(Hello))] public string HelloHint = "Print \"Hello\"!";
+
+[Separator("Enum")] 
+public AIState State = AIState.None;
+[ConditionalField(nameof(State), AIState.Walk)] public float WalkSpeed;
+[ConditionalField(nameof(State), AIState.Idle)] public float IdleTime;
 ```
-![ConditionalField Example][ConditionalField]
 
-[ConditionalField]: http://deadcow.ru/MyBox/ConditionalField.gif "ConditionalField Example"
+![](https://habrastorage.org/webt/x9/93/gk/x993gkkz-twqu25r9o4f7gbhk6w.gif)
 
 ***
 
