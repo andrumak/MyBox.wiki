@@ -57,7 +57,9 @@ This attribute allows you to conditionally hide/show fields in inspector, based 
 By default ConditionalField checks if "fieldToCheck" value is not null, not 0 and not empty.
 So basically it means "if something assigned to field A, show field B". <br />
 
-You may also specify "compareValue". Very handy to check for specific enum value. <br />
+Second parameter is "inverse", well.. to inverse the result 🙂 This one is optional <br />
+
+You may also specify "compareValues". Very handy to check for specific enum value. <br />
 Another option is "inverse". In case if you want to show field if other field is null or empty. <br />
 
 ```c#
@@ -72,16 +74,25 @@ public bool Teleport;
 
 [Separator("String")]
 public string Hello;
-[ConditionalField(nameof(Hello), "Hello")] public string HelloWorld = "World! :)";
+[ConditionalField(nameof(Hello), false, "Hello")] public string HelloWorld = "World! :)";
 [ConditionalField(nameof(Hello))] public string HelloHint = "Print \"Hello\"!";
 
 [Separator("Enum")] 
 public AIState State = AIState.None;
-[ConditionalField(nameof(State), AIState.Walk)] public float WalkSpeed;
-[ConditionalField(nameof(State), AIState.Idle)] public float IdleTime;
+[ConditionalField(nameof(State), false, AIState.Walk)] public float WalkSpeed;
+[ConditionalField(nameof(State), false, AIState.Idle)] public float IdleTime;
 ```
 
 ![](https://habrastorage.org/webt/x9/93/gk/x993gkkz-twqu25r9o4f7gbhk6w.gif)
+<br />
+
+You may also specify several compare values: <br />
+```c#
+public AIState State = AIState.None;
+[ConditionalField(nameof(State), false, AIState.Walk, AIState.Run)] public float Speed;
+```
+Thanks to Kaynn-Cahya for this addition 🤓
+
 
 ***
 
