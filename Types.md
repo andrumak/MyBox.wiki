@@ -80,6 +80,14 @@ public class AgentAgeDictionary : MyDictionary<Agent, int> {}
 
 ------
 
+### MinMaxInt and MinMaxFloat
+
+`public MinMaxInt Damage;`<br />
+
+![](https://habrastorage.org/webt/ge/p0/he/gep0headhzr5g6xjdr9fkfporsq.gif)
+
+------
+
 ### Optional and OptionalMinMax
 You may use predefined Optional types like OptionalFloat, OptionalString or OptionalComponent etc.<br />
 Or create your own with one line of code: <br />
