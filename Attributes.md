@@ -1,4 +1,5 @@
 ### [Sources](https://github.com/Deadcows/MyBox/tree/master/Attributes)
+
 **[AutoProperty](https://github.com/Deadcows/MyBox/wiki/Attributes#autoproperty)** — Assign fields automatically<br />
 **[ButtonMethod](https://github.com/Deadcows/MyBox/wiki/Attributes#buttonmethod)** — Display button in inspector<br />
 **[ConditionalField](https://github.com/Deadcows/MyBox/wiki/Attributes#conditionalfield)** — Conditionally display property in inspector, based on some other property value<br />
@@ -9,6 +10,7 @@
 **[MustBeAssigned](https://github.com/Deadcows/MyBox/wiki/Attributes#mustbeassigned)** — Automatically checks if field is assigned<br />
 **[PositiveValueOnly](https://github.com/Deadcows/MyBox/wiki/Attributes#positivevalueonly)** — Prohibit values below zero<br />
 **[ReadOnly](https://github.com/Deadcows/MyBox/wiki/Attributes#readonly)** — Draw property with disabled GUI<br />
+**[RequireTag and RequireLayer](https://github.com/Deadcows/MyBox/wiki/Attributes#requiretag-and-requirelayer)** — Automatically set Tag and Layer<br />
 **[SearchableEnum](https://github.com/Deadcows/MyBox/wiki/Attributes#searchableenum)** — Nice UI for enums with lots of elements<br />
 **[Separator](https://github.com/Deadcows/MyBox/wiki/Attributes#separator)** — Draw separator with or without title<br />
 
@@ -211,6 +213,18 @@ public float CurrentHealth;
 
 [ReadOnly]: http://deadcow.ru/MyBox/ReadOnly.png "ReadOnly Example"
 
+***
+
+### RequireTag and RequireLayer:
+```c#
+[RequireLayer("Interactive")]
+[RequireTag("Acquirable")]
+public class PickupItem : MonoBehaviour { ... }
+```
+This attributes will set layer and tag for GameObject with such MonoBehaviour every time you'll enter playmode.<br />
+Changes will persist when you will exit playmode<br />
+
+_Note that this attributes will work on objects present on scene initially and not for instantiated during playmode_
 ***
 
 ### SearchableEnum:
