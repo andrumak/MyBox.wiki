@@ -156,12 +156,13 @@ public int SortingLayer;
 ### MinMaxRange, RangedFloat and RangedInt:
 by [Richard Fine](https://bitbucket.org/richardfine/scriptableobjectdemo)
 
-RangedFloat may be used without MinMaxRange. Default is 0-1 range
 ```c#
 public class RandomisedHealth : MonoBehaviour
 {
 	[MinMaxRange(80, 120)] 
-	public RangedFloat Health;
+	// Will be set to 90-100 by default in inspector
+	public RangedInt Health = new RangedInt(90, 100); 
+	[MinMaxRange(0, 1)] 
 	public RangedFloat Raito;
 }
 ```
