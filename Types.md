@@ -44,6 +44,18 @@ Comes with extension method for Animator:<br />
 
 ------
 
+### AssetPath and AssetFolderPath
+String wrapper to display "Browse" button in inspector.<br />
+Allows to browse for folder or file path under Assets folder.<br />
+
+	public AssetPath RequiredAsset;
+	public AssetPath MainScenePath = AssetPath.WithExtension("unity");
+	[Separator]
+	public AssetFolderPath GameplayTestsFolder;
+
+![](https://habrastorage.org/webt/xi/qg/mv/xiqgmvgkjba9y3hehoouky5gjh4.png)
+
+------
 ### Billboard Component
 Object with this component will always face camera
 
