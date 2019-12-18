@@ -65,7 +65,9 @@ Object with this component will always face camera
 ------
 
 ### ColliderGizmo Component
-Draw gizmo for colliders. One of the most useful components in my collection! 
+Visualize colliders on scene</br>
+Works with Box, Sphere, Edge, Box2d, Circle2d, Edge2d Colliders. </br>
+Also supports NavMeshObstacles!
 
 ![](https://habrastorage.org/webt/cy/7s/sm/cy7ssmqscqefqnydmdtwmitqutk.gif)
 
