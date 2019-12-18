@@ -62,7 +62,6 @@ So basically it means "if something assigned to field A, show field B". <br />
 Second parameter is "inverse", well.. to inverse the result 🙂 This one is optional <br />
 
 You may also specify "compareValues". Very handy to check for specific enum value. <br />
-Another option is "inverse". In case if you want to show field if other field is null or empty. <br />
 
 ```c#
 [Separator("GameObject / Component")]
