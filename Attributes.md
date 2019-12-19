@@ -137,6 +137,41 @@ Set displayScriptField to false (by default it's true) to hide property field on
 
 ***
 
+### Foldout:
+[Official repo](https://github.com/PixeyeHQ/InspectorFoldoutGroup)<br />
+Put attribute before variable and you are done !
+
+```c#
+public class Player : MonoBehaviour
+{
+    [Foldout("Setup")] public Transform selfTransform;
+    [Foldout("Data")] public int HP;
+    [Foldout("Data")] public int AT;
+}
+```
+
+You don't need to write [Foldout] attribute each time! Instead, you can add "true" bool check after naming to put all properties to the specified group:
+
+```c#
+public class Player : MonoBehaviour
+{
+    [Foldout("DATA OBJECT", true)] 
+    public int hp;
+    public int attack = 20;
+    [SerializeField]
+    private GameObject self;
+	
+    [Foldout("DATA ATTACK")] 
+    public int AT;
+}
+```
+
+![](https://camo.githubusercontent.com/a182619dd043236ac41e00d7e8dcbcc454048f0a/68747470733a2f2f692e6779617a6f2e636f6d2f32636535303065363366643630346465383039386165636532666133353466612e706e67)
+
+Thanks to PixeyeHQ for this attribute! 🤓
+
+***
+
 ### Tag, Layer, SpriteLayer:
 ```c#
 [Tag]
