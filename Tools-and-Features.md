@@ -130,6 +130,17 @@ public bool Prepare()
 
 ------
 
+## Reworked UnityEvent inspector
+
+Nice-looking UnityEvent inspector, allows to fold and reorder your event subscribers:
+
+![](https://user-images.githubusercontent.com/6024487/34806676-697fdfb4-f652-11e7-883e-d8c6fdcd826c.gif)
+
+_thanks to [Byron Mayne](https://gist.github.com/ByronMayne/70a46e73f3af7fb9fec7437174dd4858) for sharing_
+
+
+------
+
 //TODO:
 ImageStringConverter
 
