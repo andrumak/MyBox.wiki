@@ -239,7 +239,9 @@ public float ChaseSpeed;
 ***
 
 ### ReadOnly:
-I use it in rare cases to debug things through inspector
+Might be used as Edit Time Editable or simply Read Only property.
+To assign values in EditMode and lock them in PlayMode use [ReadOnly(true)]
+
 ```c#
 public float InitialHealth = 100;
 [ReadOnly]
