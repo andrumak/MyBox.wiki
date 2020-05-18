@@ -3,6 +3,7 @@
 **[AutoProperty](https://github.com/Deadcows/MyBox/wiki/Attributes#autoproperty)** — Assign fields automatically<br />
 **[ButtonMethod](https://github.com/Deadcows/MyBox/wiki/Attributes#buttonmethod)** — Display button in inspector<br />
 **[ConditionalField](https://github.com/Deadcows/MyBox/wiki/Attributes#conditionalfield)** — Conditionally display property in inspector, based on some other property value<br />
+**[ConstantsSelection](https://github.com/Deadcows/MyBox/wiki/Attributes#conditionalfield)** — Popup of const, readonly or static fields and properties<br />
 **[DefinedValues](https://github.com/Deadcows/MyBox/wiki/Attributes#definedvalues)** — Display Dropdown with predefined values<br />
 **[DisplayInspector](https://github.com/Deadcows/MyBox/wiki/Attributes#displayinspector)** — Display one inspector inside of another<br />
 **[Foldout](https://github.com/Deadcows/MyBox/wiki/Attributes#foldout)** — Group your fields in inspector<br />
@@ -109,8 +110,24 @@ public class GOCollection : CollectionWrapper<GameObject> {}
 
 ![](https://habrastorage.org/webt/y7/mc/uz/y7mcuzqygtqbqo9ve3p_fbcvilg.png)
 
+***
 
+### ConstantsSelection:
+Allows to display a popup of const, readonly, static fields and properties defined in specified script:
 
+```
+[ConstantsSelection(typeof(PresetLayers))] public string DefaultLayer = "Default";
+[ConstantsSelection(typeof(Vector3))] public Vector3 UnityDefaultVectors;
+[ConstantsSelection(typeof(Color))] public Color UnityDefaultColors;
+
+public class PresetLayers
+{
+	public const string Interactive = "Interactive";
+	public const string Obstacle = "Obstacle";
+}
+```
+
+![](https://habrastorage.org/webt/f5/ex/qp/f5exqp7_4pc2hfdnnbprzperzgq.gif)
 
 ***
 
