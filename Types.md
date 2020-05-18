@@ -108,7 +108,7 @@ public class AgentAgeDictionary : MyDictionary<Agent, int> {}
 
 ------
 
-### MyCursor —  Nice way to set cursor with hotspot
+### MyCursor
 
 ```
 public MyCursor Regular;
