@@ -274,10 +274,12 @@ public float CurrentHealth;
 [RequireTag("Acquirable")]
 public class PickupItem : MonoBehaviour { ... }
 ```
-This attributes will set layer and tag for GameObject with such MonoBehaviour every time you'll enter playmode.<br />
+This attributes will set layer and tag of GameObject with such script on playmode.<br />
 Changes will persist when you will exit playmode<br />
 
-_Note that this attributes will work on objects present on scene initially and not for instantiated during playmode_
+You may use layer index instead of a name <br />
+
+_only works on objects present on scene initially, won't work on objects instantiated during playmode_
 ***
 
 ### SearchableEnum:
