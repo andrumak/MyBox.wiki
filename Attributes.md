@@ -57,12 +57,12 @@ private string CollectColliders()
 ### ConditionalField:
 This attribute allows you to conditionally hide/show fields in inspector, based on some other field. <br /> 
 
-By default ConditionalField checks if "fieldToCheck" value is not null, not 0 and not empty.
-So basically it means "if something assigned to field A, show field B". <br />
+By default ConditionalField checks if "fieldToCheck" value is not null, not 0 and not empty.<br />
+Basically it means "if something assigned to field A, show field B". <br />
 
 Second parameter is "inverse", well.. to inverse the result 🙂 This one is optional <br />
 
-You may also specify "compareValues". Very handy to check for specific enum value. <br />
+You may also specify "compareValues". Very handy to check for specific enum value for example! <br />
 
 ```c#
 [Separator("GameObject / Component")]
@@ -88,12 +88,27 @@ public AIState State = AIState.None;
 ![](https://habrastorage.org/webt/x9/93/gk/x993gkkz-twqu25r9o4f7gbhk6w.gif)
 <br />
 
-You may also specify several compare values: <br />
+Thanks to [Kaynn-Cahya](https://github.com/Kaynn-Cahya) you may also specify several compare values!🤓: <br />
+
 ```c#
 public AIState State = AIState.None;
 [ConditionalField(nameof(State), false, AIState.Walk, AIState.Run)] public float Speed;
 ```
-Thanks to Kaynn-Cahya for this addition 🤓
+
+To conditionally hide array field you need to wrap it with [CollectionWrapper](https://github.com/Deadcows/MyBox/blob/master/Types/CollectionWrapper.cs): <br />
+
+```c#
+public bool ShowWrappedCollection;
+[ConditionalField(nameof(ShowWrappedCollection))]
+public GOCollection WrappedCollection;
+
+[Serializable]
+public class GOCollection : CollectionWrapper<GameObject> {}
+```
+
+![](https://habrastorage.org/webt/y7/mc/uz/y7mcuzqygtqbqo9ve3p_fbcvilg.png)
+
+
 
 
 ***
