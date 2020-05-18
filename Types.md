@@ -39,11 +39,19 @@ For instance, I use it with UI objects, to hide in editor and automatically show
 ------
 
 ### AnimationStateReference
-On object with Animator allows to assign specific AnimationClip.<br />
-Comes with extension method for Animator:<br />
-`void Play(this Animator animator, AnimationStateReference state)`
+Use to specify some AnimationClip on assigned Animator. <br />
+Will automatically use Animator of current object, if any.<br />
 
-![](https://habrastorage.org/webt/u4/mn/if/u4mnifbnww6yywhzvoaaiz1u0zk.gif)
+```
+public AnimationStateReference JumpState;
+
+private void Update()
+{
+	if (Input.GetKeyDown(KeyCode.Space)) JumpState.Play();
+}
+```
+
+![](https://habrastorage.org/webt/l_/r5/an/l_r5an_3-qljy-_qeschhue2uey.gif)
 
 ------
 
