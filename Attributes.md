@@ -6,6 +6,7 @@
 **[DefinedValues](https://github.com/Deadcows/MyBox/wiki/Attributes#definedvalues)** — Display Dropdown with predefined values<br />
 **[DisplayInspector](https://github.com/Deadcows/MyBox/wiki/Attributes#displayinspector)** — Display one inspector inside of another<br />
 **[Foldout](https://github.com/Deadcows/MyBox/wiki/Attributes#foldout)** — Group your fields in inspector<br />
+**[InitializeField](https://github.com/Deadcows/MyBox/wiki/Attributes#initializefield)** — Field that is not editable in playmode<br />
 **[Tag, Layer, SpriteLayer](https://github.com/Deadcows/MyBox/wiki/Attributes#tag-layer-spritelayer)** — Dropdown with Tags, Layers or SpriteLayers<br />
 **[MinMaxRange, RangedFloat and RangedInt](https://github.com/Deadcows/MyBox/wiki/Attributes#minmaxrange-rangedfloat-and-rangedint)** — Ranged sliders<br />
 **[MustBeAssigned](https://github.com/Deadcows/MyBox/wiki/Attributes#mustbeassigned)** — Automatically checks if field is assigned<br />
@@ -185,6 +186,20 @@ public class Player : MonoBehaviour
 ![](https://camo.githubusercontent.com/a182619dd043236ac41e00d7e8dcbcc454048f0a/68747470733a2f2f692e6779617a6f2e636f6d2f32636535303065363366643630346465383039386165636532666133353466612e706e67)
 
 Thanks to PixeyeHQ for this attribute! 🤓
+
+***
+
+### InitializeField:
+Field will be not editable at playmode:
+
+```
+[InitializationField] public int MaxHP;
+[ReadOnly] public int CurrentHP;
+```
+
+![](https://habrastorage.org/webt/ks/l9/av/ksl9avb7obesrpino0n5h9x1dcs.png)
+
+_69 in this example is pure random, I swear!_
 
 ***
 
