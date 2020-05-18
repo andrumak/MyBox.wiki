@@ -7,6 +7,7 @@
 **[Billboard Component](https://github.com/Deadcows/MyBox/wiki/Types#billboard-component)** — Force object to always face camera<br />
 **[ColliderGizmo Component](https://github.com/Deadcows/MyBox/wiki/Types#collidergizmo-component)** — Highlight colliders and triggers in SceneView<br />
 **[FPSCounter Component](https://github.com/Deadcows/MyBox/wiki/Types#fpscounter)** — Display FPS counter on Playmode<br />
+**[MyCursor](https://github.com/Deadcows/MyBox/wiki/Types#mycursor)** — Nice way to set cursor with hotspot<br />
 **[MyDictionary](https://github.com/Deadcows/MyBox/wiki/Types#mydictionary)** — Serializable Dictionary<br />
 **[MinMaxInt and MinMaxFloat](https://github.com/Deadcows/MyBox/wiki/Types#minmaxint-and-minmaxfloat)** — Asserts that Max => Min with handy inspector drawer<br />
 **[Optional and OptionalMinMax](https://github.com/Deadcows/MyBox/wiki/Types#optional-and-optionalminmax)** — Optionally assignable values<br />
@@ -104,6 +105,21 @@ I use it to preserve data in editor scripts on assembly reload.<br />
 [Serializable]
 public class AgentAgeDictionary : MyDictionary<Agent, int> {}
 `
+
+------
+
+### MyCursor —  Nice way to set cursor with hotspot
+
+```
+public MyCursor Regular;
+public MyCursor Interact;
+...
+Interact.ApplyAsConfinedCursor();
+Interact.ApplyAsLockedCursor();
+Interact.ApplyAsFreeCursor();
+```
+
+![](https://habrastorage.org/webt/iw/px/fr/iwpxfrrjcpkmokezqyj2viy_zto.gif)
 
 ------
 
