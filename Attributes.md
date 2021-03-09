@@ -314,6 +314,17 @@ You may use layer index instead of a name <br />
 _only works on objects present on scene initially, won't work on objects instantiated during playmode_
 ***
 
+### Scene 
+by [Anton](https://github.com/antontidev)
+
+```c#
+[Scene]
+public string SceneA;
+```
+![](https://habrastorage.org/webt/eo/eq/rg/eoeqrgmjrpqep-i3v8kfkvub5-y.png)
+
+_Consider to use [SceneReference type](https://github.com/Deadcows/MyBox/wiki/Types#scenereference) instead as it keeps scene reference if Scene is renamed_
+
 ### SearchableEnum:
 by incredible [Ryan Hipple](https://github.com/roboryantron/UnityEditorJunkie)
 
