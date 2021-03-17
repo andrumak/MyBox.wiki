@@ -57,7 +57,7 @@ private string CollectColliders()
 
 ***
 
-### ConditionalField:
+## ConditionalField:
 This attribute allows you to conditionally hide/show fields in inspector, based on some other field. <br /> 
 
 By default ConditionalField checks if "fieldToCheck" value is not null, not 0 and not empty.<br />
@@ -98,18 +98,27 @@ public AIState State = AIState.None;
 [ConditionalField(nameof(State), false, AIState.Walk, AIState.Run)] public float Speed;
 ```
 
-To conditionally hide array field you need to wrap it with [CollectionWrapper](https://github.com/Deadcows/MyBox/blob/master/Types/CollectionWrapper.cs): <br />
+### ConditionalField with Arrays
+There is a natural limitation in Unity preventing usage of attribute drawers (such as ConditionalField) on arrays. <br />
+To handle such cases [CollectionWrapper](https://github.com/Deadcows/MyBox/blob/master/Types/CollectionWrapper.cs) was made. <br />
 
 ```c#
 public bool ShowWrappedCollection;
 [ConditionalField(nameof(ShowWrappedCollection))]
 public GOCollection WrappedCollection;
 
+
 [Serializable]
 public class GOCollection : CollectionWrapper<GameObject> {}
 ```
 
 ![](https://habrastorage.org/webt/y7/mc/uz/y7mcuzqygtqbqo9ve3p_fbcvilg.png)
+
+**Since Unity 2020.1 you may use generics directly** but field name won't be shown in inspector 🙄
+```c#
+[ConditionalField(nameof(ShowWrappedCollection))]
+public CollectionWrapper<GameObject> WrappedCollection;
+```
 
 ***
 
