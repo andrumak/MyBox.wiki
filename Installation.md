@@ -18,5 +18,13 @@ The package is available on the [openupm registry](https://openupm.com). You may
 openupm add com.domybest.mybox
 ```
 
+### Enable Intellisense
+To see method descriptions you need to enable .csproj generation in Unity preferences:<br />
+In Unity Editor, open <i>Edit > Preferences > External Tools</i> and enable <i>"Generate .csproj files for"</i> <b>Registry packages</b> and <b>Git packages</b>, then click <i>"Regenerate project files"</i>.<br /> 
+![](https://habrastorage.org/webt/l9/lu/d9/l9lud9vdudpcau6r5eali1rxcxi.png)
+<br />
+The next time you open your IDE, Intellisense will show you comments for MyBox's methods.
+
+
 <br /><br />
 ...or simply put MyBox folder downloaded from git somewhere under your Assets folder 🤨<br />
