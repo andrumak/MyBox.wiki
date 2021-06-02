@@ -91,7 +91,7 @@ This component allows to generate Mesh from PolygonCollider2D data <br />
 Edit PolygonCollider shape and use FillShape button, or generate mesh at runtime with FillShape() method <br />
 
 
-![](https://habrastorage.org/webt/dw/v8/xx/dwv8xxid8e8zved6ksabtiavwmw.png)
+![](https://habrastorage.org/webt/ex/td/u3/extdu3rn_fgfoixox3-nhyo6_i8.png)
 
 This type was used to create foregrounds in The Final Station game 🙂
 
