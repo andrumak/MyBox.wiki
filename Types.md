@@ -85,8 +85,16 @@ Also supports NavMeshObstacles!
 
 ------
 
-//TODO:
-//ColliderToMesh
+### ColliderToMesh
+This component allows to generate Mesh from PolygonCollider2d data <br />
+Edit PolygonCollider shape and use FillShape button, or generate mesh at runtime with FillShape() method <br />
+
+
+![](https://habrastorage.org/webt/dw/v8/xx/dwv8xxid8e8zved6ksabtiavwmw.png)
+
+This type was used to create foregrounds in The Final Station game 🙂
+
+![](https://habrastorage.org/webt/ys/zc/nk/yszcnkbwmcuenx0occkem6zejqi.gif)
 
 ------
 
