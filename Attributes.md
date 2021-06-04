@@ -22,6 +22,7 @@
 
 ### AutoProperty:
 Automatically assign property on Scene Save event (works best with [AutoSave Feature!](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#cleanup-empty-directories-and-autosave-features-and-some-hotkeys))<br />
+When used in Prefabs will be checked on Prefab Stage Opened and Saved<br />
 Bind and cache components and arrays of components.<br />
 Allows to save some code time and gain bits of performance with absence of GetComponent calls<br />
 You'll get error message if there is no matching components.<br />
