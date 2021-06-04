@@ -22,12 +22,20 @@
 
 ### AutoProperty:
 Automatically assign property on Scene Save event (works best with [AutoSave Feature!](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#cleanup-empty-directories-and-autosave-features-and-some-hotkeys))<br />
-Bind and cache components and arrays of components from child objects.<br />
-Allows to save some code time and gain bits of performance with absense of GetComponent calls<br />
-You'll get error message if there is no matching components.
+Bind and cache components and arrays of components.<br />
+Allows to save some code time and gain bits of performance with absence of GetComponent calls<br />
+You'll get error message if there is no matching components.<br />
+Several modes are supported: </br>
+* AutoPropertyMode.Children is default, similar to GetComponentsInChildren()
+* AutoPropertyMode.Parent — similar to GetComponentsInParent()
+* AutoPropertyMode.Scene — similar to Object.FindObjectsOfType()
+* AutoPropertyMode.Asset will search for this asset type in Assets folder
+* AutoPropertyMode.Any works as "Scene + Asset" modes
+
 ```c#
-[AutoProperty] public Rigidbody AbsentRB;
-[AutoProperty] public AudioManager AudioManager;
+[AutoProperty(AutoPropertyMode.Parent)] public Rigidbody AbsentRB;
+// Assuming AudioManager is "ScriptableObject Singleton" in your project
+[AutoProperty(AutoPropertyMode.Asset)] public AudioManager AudioManager;
 [AutoProperty] public Collider[] ChildColliders;
 [AutoProperty] public GuidComponent[] ChildGuids;
 ```
