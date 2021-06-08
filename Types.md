@@ -14,10 +14,9 @@
 **[MyDictionary](https://github.com/Deadcows/MyBox/wiki/Types#mydictionary)** — Serializable Dictionary<br />
 **[Optional and OptionalMinMax](https://github.com/Deadcows/MyBox/wiki/Types#optional-and-optionalminmax)** — Optionally assignable values<br />
 **[Reorderable Collections](https://github.com/Deadcows/MyBox/wiki/Types#reorderable-collections)** — Reorder your collections in inspector<br />
-**SceneReference** <br />
+**[SceneReference Component](https://github.com/Deadcows/MyBox/wiki/Types#scenereference)** — Reference scene with Scene asset in inspector<br />
 **Singleton** <br />
 **TransformData** <br />
-**[SceneReference Component](https://github.com/Deadcows/MyBox/wiki/Types#scenereference)** — Reference scene with Scene asset in inspector<br />
 **UIFollow Component** <br />
 **UIImageBasedButton Component** <br />
 **UIImageBasedToggle Component** <br />
@@ -25,20 +24,6 @@
 **UISizeBy Component** <br />
 **WaitForUnscaledSeconds** <br />
 
---------
-
-### Guid Component
-Generates unique id no matter what (i.e. handles object duplication or prefab instances etc).<br />
-The most viable way to create Save Game System.
-
-![](https://habrastorage.org/webt/hf/o9/vc/hfo9vcbyso2n-9rkiizrpsffl5a.png)
-
-------
-
-### SceneReference 
-Allows to refer to Scene asset in inspector and access scene via SceneName or SceneIndex.
-
-![](https://habrastorage.org/webt/6i/ys/qp/6iysqpudyt-rycr_64r_3h4hkv0.gif)
 
 ------
 
@@ -109,21 +94,37 @@ This type was used to create foregrounds in The Final Station game 🙂
 
 ------
 
+### Commentary Component 
+// TODO
+
+------
+
+### Coroutine Group
+// TODO
+
+------
+
 ### FPSCounter
 Add this to any object on scene to draw FPS counter in playmode.<br /> 
 Allows to specify ui position and target framerate. Target Framerate is used to indicate current performance with color.
 
 ![](https://habrastorage.org/webt/xm/4-/zy/xm4-zydcysok55n8w-js3g_cwau.png)
 
+--------
+
+### Guid Component
+Generates unique id no matter what (i.e. handles object duplication or prefab instances etc).<br />
+The most viable way to create Save Game System.
+
+![](https://habrastorage.org/webt/hf/o9/vc/hfo9vcbyso2n-9rkiizrpsffl5a.png)
+
 ------
 
-### MyDictionary
-For now MyDictionary is not for inspector usage, but rather for caching.<br />
-I use it to preserve data in editor scripts on assembly reload.<br />
-`
-[Serializable]
-public class AgentAgeDictionary : MyDictionary<Agent, int> {}
-`
+### MinMaxInt and MinMaxFloat
+
+`public MinMaxInt Damage;`<br />
+
+![](https://habrastorage.org/webt/ge/p0/he/gep0headhzr5g6xjdr9fkfporsq.gif)
 
 ------
 
@@ -142,11 +143,13 @@ Interact.ApplyAsFreeCursor();
 
 ------
 
-### MinMaxInt and MinMaxFloat
-
-`public MinMaxInt Damage;`<br />
-
-![](https://habrastorage.org/webt/ge/p0/he/gep0headhzr5g6xjdr9fkfporsq.gif)
+### MyDictionary
+For now MyDictionary is not for inspector usage, but rather for caching.<br />
+I use it to preserve data in editor scripts on assembly reload.<br />
+`
+[Serializable]
+public class AgentAgeDictionary : MyDictionary<Agent, int> {}
+`
 
 ------
 
@@ -162,7 +165,6 @@ OptionalMinMax, well, is for optionally set min and max float values
 
 ![](https://habrastorage.org/webt/nn/kx/ve/nnkxvexvnho1autfxgnbt25xwii.gif)
 
-
 ------
 
 ### Reorderable Collections
@@ -173,16 +175,55 @@ Create your own with one line of code: <br />
 
 ![](https://habrastorage.org/webt/k2/hj/vm/k2hjvmkgkrhb7dfrb8nr73vzvqu.gif)
 
+------
+
+### SceneReference 
+Allows to refer to Scene asset in inspector and access scene via SceneName or SceneIndex.
+
+![](https://habrastorage.org/webt/6i/ys/qp/6iysqpudyt-rycr_64r_3h4hkv0.gif)
 
 ------
 
-//UIFollow
+### Singleton
+//TODO
 
-//UIImageBasedButton
+------
 
-//UIImageBasedToggle
+### TransformData
+// TODO
 
-//UISizeBy
+------
+
+###UIFollow Component
+// TODO
+
+------
+
+###UIImageBasedButton Component
+// TODO
+
+------
+
+### UIImageBasedToggle Component
+// TODO
+
+------
+
+### UIRelativePosition Component
+// TODO
+
+------
+
+### UISizeBy Component
+// TODO
+
+------
+
+### WaitForUnscaledSeconds
+// TODO
+
+
+
 
 ### //    Editor Types    //
 
