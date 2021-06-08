@@ -13,7 +13,6 @@
 **[MinMaxRange, RangedFloat and RangedInt](https://github.com/Deadcows/MyBox/wiki/Attributes#minmaxrange-rangedfloat-and-rangedint)** — Ranged sliders<br />
 **MaxValue, MinValue and PositiveValueOnly** <br />
 **[MustBeAssigned](https://github.com/Deadcows/MyBox/wiki/Attributes#mustbeassigned)** — Automatically checks if field is assigned<br />
-**[PositiveValueOnly](https://github.com/Deadcows/MyBox/wiki/Attributes#positivevalueonly)** — Prohibit values below zero<br />
 **OverrideLabel** <br />
 **[ReadOnly](https://github.com/Deadcows/MyBox/wiki/Attributes#readonly)** — Draw property with disabled GUI<br />
 **RegexString** <br />
@@ -22,7 +21,7 @@
 **[SearchableEnum](https://github.com/Deadcows/MyBox/wiki/Attributes#searchableenum)** — Nice UI for enums with lots of elements<br />
 **[Separator](https://github.com/Deadcows/MyBox/wiki/Attributes#separator)** — Draw separator with or without title<br />
 
----------
+-------
 
 ### AutoProperty:
 Automatically assign property on Scene Save event (works best with [AutoSave Feature!](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#cleanup-empty-directories-and-autosave-features-and-some-hotkeys))<br />
@@ -55,7 +54,7 @@ Another use-case for this attribute:
 [AutoProperty(AutoPropertyMode.Scene)] public Camera[] AllCamerasOnScene;
 ```
 
-***
+-------
 
 ### ButtonMethod:
 You may apply this attribute to any method and this will appear in inspector as a button. <br />
@@ -76,9 +75,14 @@ private string CollectColliders()
 
 [ButtonAttribute]: https://habrastorage.org/webt/65/5p/it/655pit_y1cjrg9umxlxuxj5g03c.gif "ButtonAttribute Example"
 
-***
+-------
 
-## ConditionalField:
+### CharacterRange
+// TODO
+
+-------
+
+### ConditionalField:
 This attribute allows you to conditionally hide/show fields in inspector, based on some other field. <br /> 
 
 By default ConditionalField checks if "fieldToCheck" value is not null, not 0 and not empty.<br />
@@ -141,7 +145,7 @@ public class GOCollection : CollectionWrapper<GameObject> {}
 public CollectionWrapper<GameObject> WrappedCollection;
 ```
 
-***
+-------
 
 ### ConstantsSelection:
 Allows to display a popup of const, readonly, static fields and properties defined in specified script:
@@ -160,7 +164,7 @@ public class PresetLayers
 
 ![](https://habrastorage.org/webt/f5/ex/qp/f5exqp7_4pc2hfdnnbprzperzgq.gif)
 
-***
+-------
 
 ### DefinedValues:
 ```c#
@@ -171,7 +175,7 @@ public int AgentHeight;
 
 [DefinedValues]: http://deadcow.ru/MyBox/DefinedValues.gif "DefinedValues Example"
 
-***
+-------
 
 ### DisplayInspector:
 Displays one inspector inside of another. 
@@ -200,7 +204,7 @@ Set displayScriptField to false (by default it's true) to hide property field on
 [DisplayInspector]: http://deadcow.ru/MyBox/DisplayInspector.gif "DisplayInspector Example"
 [DisplayInspector2]: http://deadcow.ru/MyBox/DisplayInspector2.gif "DisplayInspector Example2"
 
-***
+-------
 
 ### Foldout:
 [Official repo](https://github.com/PixeyeHQ/InspectorFoldoutGroup)<br />
@@ -235,7 +239,7 @@ public class Player : MonoBehaviour
 
 Thanks to PixeyeHQ for this attribute! 🤓
 
-***
+-------
 
 ### InitializationField:
 Field will be not editable at playmode:
@@ -249,7 +253,7 @@ Field will be not editable at playmode:
 
 _69 in this example is pure random, I swear!_
 
-***
+-------
 
 ### Tag, Layer, SpriteLayer:
 ```c#
@@ -264,7 +268,7 @@ public int SortingLayer;
 
 [Layer]: https://habrastorage.org/webt/gj/is/yh/gjisyhaqi3hgzrghuvt3ppevfs8.gif "Layer Example"
 
-***
+-------
 
 ### MinMaxRange, RangedFloat and RangedInt:
 by [Richard Fine](https://bitbucket.org/richardfine/scriptableobjectdemo)
@@ -283,7 +287,23 @@ public class RandomisedHealth : MonoBehaviour
 
 [MinMaxRange]: http://deadcow.ru/MyBox/MinMaxRange.gif "MinMaxRange Example"
 
-***
+-------
+
+### MaxValue, MinValue and PositiveValueOnly
+
+PositiveValueOnly:
+Assures that value is positive. Works with numbers and vectors
+```c#
+[PositiveValueOnly]
+public Vector2 ScanRange;
+[PositiveValueOnly]
+public float ChaseSpeed;
+```
+![PositiveValueOnly Example][PositiveValueOnly]
+
+[PositiveValueOnly]: https://habrastorage.org/webt/kj/g_/tx/kjg_tx0agin62_9grlpebcrpzi4.gif "PositiveValueOnly Example"
+
+-------
 
 ### MustBeAssigned:
 Previously I used a lot of Debug.Assert() in Awake to ensure that all desired values are assigned through inspector.
@@ -300,21 +320,12 @@ public float MyFloat;
 
 [MustBeAssigned]: http://deadcow.ru/MyBox/MustBeAssigned.png "MustBeAssigned Example"
 
-***
+-------
 
-### PositiveValueOnly:
-Assures that value is positive. Works with numbers and vectors
-```c#
-[PositiveValueOnly]
-public Vector2 ScanRange;
-[PositiveValueOnly]
-public float ChaseSpeed;
-```
-![PositiveValueOnly Example][PositiveValueOnly]
+### OverrideLabel
+// TODO
 
-[PositiveValueOnly]: https://habrastorage.org/webt/kj/g_/tx/kjg_tx0agin62_9grlpebcrpzi4.gif "PositiveValueOnly Example"
-
-***
+-------
 
 ### ReadOnly:
 Might be used as Edit Time Editable or simply Read Only property.
@@ -329,7 +340,12 @@ public float CurrentHealth;
 
 [ReadOnly]: http://deadcow.ru/MyBox/ReadOnly.png "ReadOnly Example"
 
-***
+-------
+
+### RegexString
+// TODO
+
+-------
 
 ### RequireTag and RequireLayer:
 ```c#
@@ -343,7 +359,8 @@ Changes will persist when you will exit playmode<br />
 You may use layer index instead of a name <br />
 
 _only works on objects present on scene initially, won't work on objects instantiated during playmode_
-***
+
+-------
 
 ### Scene 
 by [Anton](https://github.com/antontidev)
@@ -356,6 +373,8 @@ public string SceneA;
 
 _Consider to use [SceneReference type](https://github.com/Deadcows/MyBox/wiki/Types#scenereference) instead as it keeps scene reference if Scene is renamed_
 
+-------
+
 ### SearchableEnum:
 by incredible [Ryan Hipple](https://github.com/roboryantron/UnityEditorJunkie)
 
@@ -363,7 +382,7 @@ by incredible [Ryan Hipple](https://github.com/roboryantron/UnityEditorJunkie)
 
 [SearchableEnum]: https://user-images.githubusercontent.com/20144789/39614240-5e844c24-4f3c-11e8-998a-e0fbf969ddd4.gif "SearchableEnum Example"
 
-***
+-------
 
 ### Separator:
 Decorative separator. May be with or without title
