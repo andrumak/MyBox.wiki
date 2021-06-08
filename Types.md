@@ -6,7 +6,7 @@
 **[ColliderGizmo Component](https://github.com/Deadcows/MyBox/wiki/Types#collidergizmo-component)** — Highlight colliders and triggers in SceneView<br />
 **[ColliderToMesh Component](https://github.com/Deadcows/MyBox/wiki/Types#collidertomesh)** — Generate Mesh from PolygonCollider2D data on the fly<br />
 **[Commentary Component](https://github.com/Deadcows/MyBox/wiki/Types#commentary-component)** — Add text commentary to your GameObjects<br />
-**[CoroutineGroup](https://github.com/Deadcows/MyBox/wiki/Types#coroutine-group)** — TODO <br />
+**[CoroutineGroup](https://github.com/Deadcows/MyBox/wiki/Types#coroutine-group)** — Wraps up bunch of coroutines to know when they all is completed<br />
 **[FPSCounter Component](https://github.com/Deadcows/MyBox/wiki/Types#fpscounter)** — Display FPS counter on Playmode<br />
 **[Guid Component](https://github.com/Deadcows/MyBox/wiki/Types#guidcomponent)** — Generate unique and persistent IDs<br />
 **[MinMaxInt and MinMaxFloat](https://github.com/Deadcows/MyBox/wiki/Types#minmaxint-and-minmaxfloat)** — Asserts that Max => Min with handy inspector drawer<br />
@@ -104,7 +104,22 @@ To enter edit mode just click on any existing commentary<br />
 ------
 
 ### Coroutine Group
-// TODO
+
+Wraps up bunch of coroutines to know when they all is completed.
+
+	// Use current MonoBehaviour to create Coroutines
+	var group = new CoroutineGroup(this);
+
+	// Or start Coroutines without MonoBehaviours
+	var group = MyCoroutines.CreateGroup();
+
+	// Add Coroutines to group
+	group.StartCoroutine(...);
+	// Check how many is currently executing
+	group.ActiveCoroutinesAmount
+	// Or with
+	group.AnyProcessing
+
 
 ------
 
