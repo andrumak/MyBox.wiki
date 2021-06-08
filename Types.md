@@ -5,7 +5,7 @@
 **[Billboard Component](https://github.com/Deadcows/MyBox/wiki/Types#billboard-component)** — Force object to always face camera<br />
 **[ColliderGizmo Component](https://github.com/Deadcows/MyBox/wiki/Types#collidergizmo-component)** — Highlight colliders and triggers in SceneView<br />
 **[ColliderToMesh Component](https://github.com/Deadcows/MyBox/wiki/Types#collidertomesh)** — Generate Mesh from PolygonCollider2D data on the fly<br />
-**[Commentary Component](https://github.com/Deadcows/MyBox/wiki/Types#commentary-component)** — TODO<br />
+**[Commentary Component](https://github.com/Deadcows/MyBox/wiki/Types#commentary-component)** — Add text commentary to your GameObjects<br />
 **[CoroutineGroup](https://github.com/Deadcows/MyBox/wiki/Types#coroutine-group)** — TODO <br />
 **[FPSCounter Component](https://github.com/Deadcows/MyBox/wiki/Types#fpscounter)** — Display FPS counter on Playmode<br />
 **[Guid Component](https://github.com/Deadcows/MyBox/wiki/Types#guidcomponent)** — Generate unique and persistent IDs<br />
@@ -95,7 +95,11 @@ This type was used to create foregrounds in The Final Station game 🙂
 ------
 
 ### Commentary Component 
-// TODO
+
+You may add several comments with one component.<br />
+To enter edit mode just click on any existing commentary<br />
+
+![](https://habrastorage.org/webt/hw/zf/go/hwzfgot_lti11r7cfvsvww_rity.gif)
 
 ------
 
