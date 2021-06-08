@@ -43,6 +43,14 @@ Several modes are supported: </br>
 ![](https://habrastorage.org/webt/ku/a5/gd/kua5gdgcw-brlzu4q_oythqjcdk.gif)<br />
 ![](https://habrastorage.org/webt/1t/ln/zs/1tlnzs6sxoejqx39flqd_zpvrhk.png)
 
+<br />
+Another use-case for this attribute:
+
+```c#
+// Automatically updated collection of types on the scene, how cool is that 😁?
+[AutoProperty(AutoPropertyMode.Scene)] public Camera[] AllCamerasOnScene;
+```
+
 ***
 
 ### ButtonMethod:
