@@ -15,7 +15,7 @@
 **[Optional and OptionalMinMax](https://github.com/Deadcows/MyBox/wiki/Types#optional-and-optionalminmax)** — Optionally assignable values<br />
 **[Reorderable Collections](https://github.com/Deadcows/MyBox/wiki/Types#reorderable-collections)** — Reorder your collections in inspector<br />
 **[SceneReference Component](https://github.com/Deadcows/MyBox/wiki/Types#scenereference)** — Reference scene with Scene asset in inspector<br />
-**[Singleton](https://github.com/Deadcows/MyBox/wiki/Types#singleton)** — TODO <br />
+**[Singleton](https://github.com/Deadcows/MyBox/wiki/Types#singleton)** — Cache and access instance of MonoBehaviour<br />
 **[TransformData](https://github.com/Deadcows/MyBox/wiki/Types#transformdata)** — TODO <br />
 **[UIFollow Component](https://github.com/Deadcows/MyBox/wiki/Types#uifollow-component)** — TODO <br />
 **[UIImageBasedButton Component](https://github.com/Deadcows/MyBox/wiki/Types#uiimagebasedbutton-component)** — TODO <br />
@@ -204,7 +204,32 @@ Allows to refer to Scene asset in inspector and access scene via SceneName or Sc
 ------
 
 ### Singleton
-//TODO
+
+To access MonoBehaviour on scene simply use `Singleton<MySingleMB>.Instance`. <br />
+This way Instance will be cached on first access <br />
+
+	private void Update()
+	{
+		// Instance will be cached on first call
+		var position = Singleton<PlayerView>.Instance.transform.position;
+	}
+
+Another way to use Singleton<T> is to make it a base class for your MonoBehaviour: <br />
+
+	public class PlayerView : Singleton<PlayerView> 
+	{
+		// This is optional setting to disable DontDestroyOnLoad()
+		protected override bool PersistentSingleton => false; 
+		
+		private void Awake()
+		{
+			// Manually call this function to cache instance and mark it with DontDestroyOnLoad()
+			// Also on this step all duplicating instances will be destroyed
+			InitializeSingleton();
+		}
+	}
+
+
 
 ------
 
