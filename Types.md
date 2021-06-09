@@ -218,18 +218,17 @@ Another way to use Singleton<T> is to make it a base class for your MonoBehaviou
 
 	public class PlayerView : Singleton<PlayerView> 
 	{
-		// This is optional setting to disable DontDestroyOnLoad()
-		protected override bool PersistentSingleton => false; 
-		
 		private void Awake()
 		{
 			// Manually call this function to cache instance and mark it with DontDestroyOnLoad()
+			// Optionally, pass "false" to this method to disable DontDestroyOnLoad()
 			// Also on this step all duplicating instances will be destroyed
 			InitializeSingleton();
 		}
 	}
 
-
+	// Now you also may access Instance like this
+	var position = PlayerView.Instance.transform.position;
 
 ------
 
