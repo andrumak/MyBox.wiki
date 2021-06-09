@@ -18,7 +18,7 @@
 **[Singleton](https://github.com/Deadcows/MyBox/wiki/Types#singleton)** — Cache and access instance of MonoBehaviour<br />
 **[TransformData](https://github.com/Deadcows/MyBox/wiki/Types#transformdata)** — Type to store and apply position, rotation and scale <br />
 **[UIFollow Component](https://github.com/Deadcows/MyBox/wiki/Types#uifollow-component)** — RectTransform will follow specified Transform<br />
-**[UIImageBasedButton Component](https://github.com/Deadcows/MyBox/wiki/Types#uiimagebasedbutton-component)** — TODO <br />
+**[UIImageBasedButton Component](https://github.com/Deadcows/MyBox/wiki/Types#uiimagebasedbutton-component)** — Used to create toggle button behaviour<br />
 **[UIImageBasedToggle Component](https://github.com/Deadcows/MyBox/wiki/Types#uiimagebasedtoggle-component)** — TODO <br />
 **[UIRelativePosition Component](https://github.com/Deadcows/MyBox/wiki/Types#uirelativeposition-component)** — TODO <br />
 **[UISizeBy Component](https://github.com/Deadcows/MyBox/wiki/Types#uisizeby-component)** — TODO <br />
