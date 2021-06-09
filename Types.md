@@ -16,7 +16,7 @@
 **[Reorderable Collections](https://github.com/Deadcows/MyBox/wiki/Types#reorderable-collections)** — Reorder your collections in inspector<br />
 **[SceneReference Component](https://github.com/Deadcows/MyBox/wiki/Types#scenereference)** — Reference scene with Scene asset in inspector<br />
 **[Singleton](https://github.com/Deadcows/MyBox/wiki/Types#singleton)** — Cache and access instance of MonoBehaviour<br />
-**[TransformData](https://github.com/Deadcows/MyBox/wiki/Types#transformdata)** — TODO <br />
+**[TransformData](https://github.com/Deadcows/MyBox/wiki/Types#transformdata)** — Type to store and apply position, rotation and scale <br />
 **[UIFollow Component](https://github.com/Deadcows/MyBox/wiki/Types#uifollow-component)** — TODO <br />
 **[UIImageBasedButton Component](https://github.com/Deadcows/MyBox/wiki/Types#uiimagebasedbutton-component)** — TODO <br />
 **[UIImageBasedToggle Component](https://github.com/Deadcows/MyBox/wiki/Types#uiimagebasedtoggle-component)** — TODO <br />
@@ -233,7 +233,16 @@ Another way to use Singleton<T> is to make it a base class for your MonoBehaviou
 ------
 
 ### TransformData
-// TODO
+
+Allows to "Bake" current transform data and Restore it via inspector <br />
+Also comes with **Save(transform)** and **Apply(transform)** methods and with **OnSaved **and **OnApplied **events
+
+	public TransformData StartGamePosition;
+	public TransformData WakeUpPosition;
+	...
+	WakeUpPosition.Apply(transform);
+
+![](https://habrastorage.org/webt/0r/oe/zk/0roezkz4wv-kv_avq4rjsgfpv2m.gif)
 
 ------
 
