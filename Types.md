@@ -17,7 +17,7 @@
 **[SceneReference Component](https://github.com/Deadcows/MyBox/wiki/Types#scenereference)** — Reference scene with Scene asset in inspector<br />
 **[Singleton](https://github.com/Deadcows/MyBox/wiki/Types#singleton)** — Cache and access instance of MonoBehaviour<br />
 **[TransformData](https://github.com/Deadcows/MyBox/wiki/Types#transformdata)** — Type to store and apply position, rotation and scale <br />
-**[UIFollow Component](https://github.com/Deadcows/MyBox/wiki/Types#uifollow-component)** — TODO <br />
+**[UIFollow Component](https://github.com/Deadcows/MyBox/wiki/Types#uifollow-component)** — RectTransform will follow specified Transform<br />
 **[UIImageBasedButton Component](https://github.com/Deadcows/MyBox/wiki/Types#uiimagebasedbutton-component)** — TODO <br />
 **[UIImageBasedToggle Component](https://github.com/Deadcows/MyBox/wiki/Types#uiimagebasedtoggle-component)** — TODO <br />
 **[UIRelativePosition Component](https://github.com/Deadcows/MyBox/wiki/Types#uirelativeposition-component)** — TODO <br />
@@ -247,7 +247,13 @@ Also comes with **Save(transform)** and **Apply(transform)** methods and with **
 ------
 
 ### UIFollow Component
-// TODO
+
+Used on object with RectTransform <br />
+Set ToFollow and add desired Offset. <br />
+GameCamera will be filled automatically (fill it if you use several cameras).
+This fields also accessible at runtime via code<br />
+
+![](https://habrastorage.org/webt/fr/qu/ie/frquie2_yckpiargpterwyydkga.png)
 
 ------
 
