@@ -19,7 +19,7 @@
 **[TransformData](https://github.com/Deadcows/MyBox/wiki/Types#transformdata)** — Type to store and apply position, rotation and scale <br />
 **[UIFollow Component](https://github.com/Deadcows/MyBox/wiki/Types#uifollow-component)** — RectTransform will follow specified Transform<br />
 **[UIImageBasedButton Component](https://github.com/Deadcows/MyBox/wiki/Types#uiimagebasedbutton-component)** — Used to create toggle button behaviour<br />
-**[UIRelativePosition Component](https://github.com/Deadcows/MyBox/wiki/Types#uirelativeposition-component)** — TODO <br />
+**[UIRelativePosition Component](https://github.com/Deadcows/MyBox/wiki/Types#uirelativeposition-component)** — Position one RectTransform relatively to another, regardless of hierarchy<br />
 **[UISizeBy Component](https://github.com/Deadcows/MyBox/wiki/Types#uisizeby-component)** — TODO <br />
 **[WaitForUnscaledSeconds](https://github.com/Deadcows/MyBox/wiki/Types#waitforunscaledseconds)** — TODO <br />
 
@@ -267,7 +267,11 @@ Comes with **OnToggled<bool>** event (first button click is "true", second is "f
 ------
 
 ### UIRelativePosition Component
-// TODO
+
+Position one RectTransform relatively to another, regardless of hierarchy <br />
+Optionally, positioning is based on X and/or Y, with or without offsets and with cursom anchoring <br />
+
+![](https://habrastorage.org/webt/v4/gn/sy/v4gnsysozzqttjieorjo7zaayqc.png)
 
 ------
 
