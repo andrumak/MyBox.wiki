@@ -19,7 +19,6 @@
 **[TransformData](https://github.com/Deadcows/MyBox/wiki/Types#transformdata)** — Type to store and apply position, rotation and scale <br />
 **[UIFollow Component](https://github.com/Deadcows/MyBox/wiki/Types#uifollow-component)** — RectTransform will follow specified Transform<br />
 **[UIImageBasedButton Component](https://github.com/Deadcows/MyBox/wiki/Types#uiimagebasedbutton-component)** — Used to create toggle button behaviour<br />
-**[UIImageBasedToggle Component](https://github.com/Deadcows/MyBox/wiki/Types#uiimagebasedtoggle-component)** — TODO <br />
 **[UIRelativePosition Component](https://github.com/Deadcows/MyBox/wiki/Types#uirelativeposition-component)** — TODO <br />
 **[UISizeBy Component](https://github.com/Deadcows/MyBox/wiki/Types#uisizeby-component)** — TODO <br />
 **[WaitForUnscaledSeconds](https://github.com/Deadcows/MyBox/wiki/Types#waitforunscaledseconds)** — TODO <br />
@@ -264,11 +263,6 @@ Comes with **OnToggled<bool>** event (first button click is "true", second is "f
 
 ![](https://habrastorage.org/webt/kl/gn/vm/klgnvmnba80smf-giaakykhgqgu.png)
 ![](https://habrastorage.org/webt/ku/gp/tf/kugptfloxf3f8na9fwkmer4emxs.gif)
-
-------
-
-### UIImageBasedToggle Component
-// TODO
 
 ------
 
