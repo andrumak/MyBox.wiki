@@ -2,7 +2,7 @@
 
 **[AutoProperty](https://github.com/Deadcows/MyBox/wiki/Attributes#autoproperty)** — Assign fields automatically<br />
 **[ButtonMethod](https://github.com/Deadcows/MyBox/wiki/Attributes#buttonmethod)** — Display button in inspector<br />
-**[CharacterRange](https://github.com/Deadcows/MyBox/wiki/Attributes#characterrange)** — TODO<br/>
+**[CharacterRange](https://github.com/Deadcows/MyBox/wiki/Attributes#characterrange)** — Filter string field by the set of characters<br/>
 **[ConditionalField](https://github.com/Deadcows/MyBox/wiki/Attributes#conditionalfield)** — Conditionally display property in inspector, based on some other property value<br />
 **[ConstantsSelection](https://github.com/Deadcows/MyBox/wiki/Attributes#constantsselection)** — Popup of const, readonly or static fields and properties<br />
 **[DefinedValues](https://github.com/Deadcows/MyBox/wiki/Attributes#definedvalues)** — Display Dropdown with predefined values<br />
@@ -78,7 +78,26 @@ private string CollectColliders()
 -------
 
 ### CharacterRange
-// TODO
+
+_See also [RegexString Attribute](https://github.com/Deadcows/MyBox/wiki/Attributes#regexstring) <br />_
+
+Allows to restrict the string field by the set of characters<br />
+Optionally, you can use several Modes: <br />
+
+	CharacterRangeMode.Allow // By default, only characters in range will be allowed
+	CharacterRangeMode.Disallow // Characters in range will be removed from the string
+	CharacterRangeMode.WarningIfAny // Highlight the field if any of the specified characters were fould
+	CharacterRangeMode.WarningIfNotMatch // Highlight the field if some characters in string are not the characters from specified range
+
+Also with the third parameter you can disable "Ignore Case" option
+
+	[CharactersRange("0123456789.-")]
+	public string DigitsOnly;
+	[CharactersRange("1234567890ABCDEF", CharacterRangeMode.WarningIfNotMatch)]
+	public string HexValue;
+		
+![](https://habrastorage.org/webt/zq/ih/pb/zqihpbsop02orgsllagwhxaf9hq.gif)
+
 
 -------
 
