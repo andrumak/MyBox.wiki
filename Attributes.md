@@ -15,7 +15,7 @@
 **[MustBeAssigned](https://github.com/Deadcows/MyBox/wiki/Attributes#mustbeassigned)** — Automatically checks if field is assigned<br />
 **[OverrideLabel](https://github.com/Deadcows/MyBox/wiki/Attributes#overridelabel)** — Change visible in Inspector field name<br />
 **[ReadOnly](https://github.com/Deadcows/MyBox/wiki/Attributes#readonly)** — Draw property with disabled GUI<br />
-**[RegexString](https://github.com/Deadcows/MyBox/wiki/Attributes#regexstring)** — TODO<br />
+**[RegexString](https://github.com/Deadcows/MyBox/wiki/Attributes#regexstring)** — Filter string field by the Regular Expression<br />
 **[RequireTag and RequireLayer](https://github.com/Deadcows/MyBox/wiki/Attributes#requiretag-and-requirelayer)** — Automatically set Tag and Layer<br />
 **[Scene](https://github.com/Deadcows/MyBox/wiki/Attributes#scene)** — Friendly way to keep Scene name as a string. See also [SceneReference type](https://github.com/Deadcows/MyBox/wiki/Types#scenereference)<br />
 **[SearchableEnum](https://github.com/Deadcows/MyBox/wiki/Attributes#searchableenum)** — Nice UI for enums with lots of elements<br />
@@ -84,10 +84,14 @@ _See also [RegexString Attribute](https://github.com/Deadcows/MyBox/wiki/Attribu
 Allows to restrict the string field by the set of characters<br />
 Optionally, you can use several Modes: <br />
 
-	CharacterRangeMode.Allow // By default, only characters in range will be allowed
-	CharacterRangeMode.Disallow // Characters in range will be removed from the string
-	CharacterRangeMode.WarningIfAny // Highlight the field if any of the specified characters were fould
-	CharacterRangeMode.WarningIfNotMatch // Highlight the field if some characters in string are not the characters from specified range
+	// By default, only characters in range will be allowed
+	CharacterRangeMode.Allow 
+	// Characters in range will be removed from the string
+	CharacterRangeMode.Disallow 
+	// Highlight the field if any of the specified characters were fould
+	CharacterRangeMode.WarningIfAny 
+	// Highlight the field if some characters in string are not the characters from specified range
+	CharacterRangeMode.WarningIfNotMatch 
 
 Also with the third parameter you can disable "Ignore Case" option
 
@@ -370,7 +374,34 @@ public float CurrentHealth;
 -------
 
 ### RegexString
-// TODO
+
+_See also [CharactersRange Attribute](https://github.com/Deadcows/MyBox/wiki/Attributes#characterrange)_
+
+Allows to apply Regular Expression rule to the string field<br />
+Optionally, you can use several Modes: <br />
+
+	// By default, keep only parts of the string that Match the Expression
+	RegexStringMode.Match
+	// Remove from the string parts that not match the Expression
+	RegexStringMode.Replace
+	// Highlight the field if any of the parts of the string matching the Expression
+	RegexStringMode.WarningIfMatch
+	// Highlight the field if some parts of the string not matching the Expression
+	RegexStringMode.WarningIfNotMatch
+
+Also with the third parameter you can specify [RegexOprions](https://docs.microsoft.com/en-us/dotnet/api/system.text.regularexpressions.regexoptions?view=net-5.0) for validator
+
+	[RegexString(MyRegex.FloatingNumber)] 
+	public string MatchDigit;
+	[RegexString(@"\d+", RegexStringMode.Replace)]
+	public string WithoutNumbers;
+	[RegexString("[a-zA-Z]+", RegexStringMode.WarningIfNotMatch)] 
+	public string Name;
+	[RegexString(MyRegex.Email, RegexStringMode.WarningIfNotMatch)]
+	public string Email;
+
+![](https://habrastorage.org/webt/ph/5m/ga/ph5mgabq3nekln4ezlaturf-no0.gif)
+
 
 -------
 
