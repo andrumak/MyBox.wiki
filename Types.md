@@ -235,7 +235,7 @@ Another way to use Singleton<T> is to make it a base class for your MonoBehaviou
 ### TransformData
 
 Allows to "Bake" current transform data and Restore it via inspector <br />
-Also comes with **Save(transform)** and **Apply(transform)** methods and with **OnSaved **and **OnApplied **events
+Also comes with **Save(transform)** and **Apply(transform)** methods and with **OnSaved** and **OnApplied** events
 
 	public TransformData StartGamePosition;
 	public TransformData WakeUpPosition;
