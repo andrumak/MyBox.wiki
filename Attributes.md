@@ -13,7 +13,7 @@
 **[MinMaxRange, RangedFloat and RangedInt](https://github.com/Deadcows/MyBox/wiki/Attributes#minmaxrange-rangedfloat-and-rangedint)** — Ranged sliders<br />
 **[MaxValue, MinValue and PositiveValueOnly](https://github.com/Deadcows/MyBox/wiki/Attributes#maxvalue-minvalue-and-positivevalueonly)** — TODO<br />
 **[MustBeAssigned](https://github.com/Deadcows/MyBox/wiki/Attributes#mustbeassigned)** — Automatically checks if field is assigned<br />
-**[OverrideLabel](https://github.com/Deadcows/MyBox/wiki/Attributes#overridelabel)** — TODO<br />
+**[OverrideLabel](https://github.com/Deadcows/MyBox/wiki/Attributes#overridelabel)** — Change visible in Inspector field name<br />
 **[ReadOnly](https://github.com/Deadcows/MyBox/wiki/Attributes#readonly)** — Draw property with disabled GUI<br />
 **[RegexString](https://github.com/Deadcows/MyBox/wiki/Attributes#regexstring)** — TODO<br />
 **[RequireTag and RequireLayer](https://github.com/Deadcows/MyBox/wiki/Attributes#requiretag-and-requirelayer)** — Automatically set Tag and Layer<br />
@@ -323,7 +323,15 @@ public float MyFloat;
 -------
 
 ### OverrideLabel
-// TODO
+
+Change visible in Inspector field name:<br />
+
+	OverrideLabel("GUID")]
+	public string InternalGUID;
+
+![](https://habrastorage.org/webt/ce/w6/yq/cew6yqilpdh_76lvs2j_ob74ocq.png)
+
+originally made to fix [serialized properties naming issue](https://forum.unity.com/threads/c-7-3-field-serializefield-support.573988/)
 
 -------
 
