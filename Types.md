@@ -248,7 +248,7 @@ Also comes with **Save(transform)** and **Apply(transform)** methods and with **
 
 ### UIFollow Component
 
-Used on object with RectTransform <br />
+Used on object with RectTransform to follow Transform on the scene<br />
 Set ToFollow and add desired Offset. <br />
 GameCamera will be filled automatically (fill it if you use several cameras).
 This fields also accessible at runtime via code<br />
@@ -258,7 +258,12 @@ This fields also accessible at runtime via code<br />
 ------
 
 ### UIImageBasedButton Component
-// TODO
+
+Used with Button and Image components to create toggle button <br />
+Comes with **OnToggled<bool>** event (first button click is "true", second is "false")<br />
+
+![](https://habrastorage.org/webt/kl/gn/vm/klgnvmnba80smf-giaakykhgqgu.png)
+![](https://habrastorage.org/webt/ku/gp/tf/kugptfloxf3f8na9fwkmer4emxs.gif)
 
 ------
 
