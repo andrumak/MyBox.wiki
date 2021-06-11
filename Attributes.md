@@ -102,6 +102,7 @@ Also with the third parameter you can disable "Ignore Case" option
 		
 ![](https://habrastorage.org/webt/zq/ih/pb/zqihpbsop02orgsllagwhxaf9hq.gif)
 
+Thanks to [tonygiang](https://github.com/tonygiang) for this Attribute 🤓!
 
 -------
 
