@@ -108,6 +108,7 @@ Thanks to [tonygiang](https://github.com/tonygiang) for this Attribute 🤓!
 
 ### ConditionalField:
 This attribute allows you to conditionally hide/show fields in inspector, based on some other field. <br /> 
+_You may also use [ReadOnlyAttribute](https://github.com/Deadcows/MyBox/wiki/Attributes#readonly) to make field disabled instead of hiding it_ <br />
 
 By default ConditionalField checks if "fieldToCheck" value is not null, not 0 and not empty.<br />
 Basically it means "if something assigned to field A, show field B". <br />
@@ -360,7 +361,7 @@ originally made to fix [serialized properties naming issue](https://forum.unity.
 -------
 
 ### ReadOnly:
-Disallow field edit in Inspector.
+Disallow field edit in Inspector. <br />
 Might also work just like [ConditionalAttribute](https://github.com/Deadcows/MyBox/wiki/Attributes#conditionalfield) to make field disabled, based on some other field value.
 
 
