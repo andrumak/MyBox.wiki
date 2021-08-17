@@ -360,8 +360,9 @@ originally made to fix [serialized properties naming issue](https://forum.unity.
 -------
 
 ### ReadOnly:
-Might be used as Edit Time Editable or simply Read Only property.
-To assign values in EditMode and lock them in PlayMode use [ReadOnly(true)]
+Disallow field edit in Inspector.
+Might also work just like [ConditionalAttribute](https://github.com/Deadcows/MyBox/wiki/Attributes#conditionalfield) to make field disabled, based on some other field value.
+
 
 ```c#
 public float InitialHealth = 100;
