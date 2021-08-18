@@ -23,7 +23,7 @@
 
 -------
 
-### AutoProperty:
+### AutoProperty
 Automatically assign property on Scene Save event (works best with [AutoSave Feature!](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#cleanup-empty-directories-and-autosave-features-and-some-hotkeys))<br />
 When used in Prefabs will be checked on Prefab Stage Opened and Saved<br />
 Bind and cache components and arrays of components.<br />
@@ -56,7 +56,7 @@ Another use-case for this attribute:
 
 -------
 
-### ButtonMethod:
+### ButtonMethod
 You may apply this attribute to any method and this will appear in inspector as a button. <br />
 If this method returns anything, result will be logged.
 ```c#
@@ -106,7 +106,7 @@ Thanks to [tonygiang](https://github.com/tonygiang) for this Attribute 🤓!
 
 -------
 
-### ConditionalField:
+### ConditionalField
 This attribute allows you to conditionally hide/show fields in inspector, based on some other field. <br /> 
 _You may also use [ReadOnlyAttribute](https://github.com/Deadcows/MyBox/wiki/Attributes#readonly) to make field disabled instead of hiding it_ <br />
 
@@ -172,7 +172,7 @@ public CollectionWrapper<GameObject> WrappedCollection;
 
 -------
 
-### ConstantsSelection:
+### ConstantsSelection
 Allows to display a popup of const, readonly, static fields and properties defined in specified script:
 
 ```
@@ -191,7 +191,7 @@ public class PresetLayers
 
 -------
 
-### DefinedValues:
+### DefinedValues
 ```c#
 [DefinedValues(1, 3, 5)]
 public int AgentHeight;
@@ -202,7 +202,7 @@ public int AgentHeight;
 
 -------
 
-### DisplayInspector:
+### DisplayInspector
 Displays one inspector inside of another. 
 It's handy if you'd like to store some settings in scriptable objects.
 
@@ -231,7 +231,7 @@ Set displayScriptField to false (by default it's true) to hide property field on
 
 -------
 
-### Foldout:
+### Foldout
 [Official repo](https://github.com/PixeyeHQ/InspectorFoldoutGroup)<br />
 Put attribute before variable and you are done !
 
@@ -266,7 +266,7 @@ Thanks to PixeyeHQ for this attribute! 🤓
 
 -------
 
-### InitializationField:
+### InitializationField
 Field will be not editable at playmode:
 
 ```
@@ -280,7 +280,7 @@ _69 in this example is pure random, I swear!_
 
 -------
 
-### Tag, Layer, SpriteLayer:
+### Tag, Layer, SpriteLayer
 ```c#
 [Tag]
 public string Tag;
@@ -295,7 +295,7 @@ public int SortingLayer;
 
 -------
 
-### MinMaxRange, RangedFloat and RangedInt:
+### MinMaxRange, RangedFloat and RangedInt
 by [Richard Fine](https://bitbucket.org/richardfine/scriptableobjectdemo)
 
 ```c#
@@ -330,7 +330,7 @@ public float ChaseSpeed;
 
 -------
 
-### MustBeAssigned:
+### MustBeAssigned
 Previously I used a lot of Debug.Assert() in Awake to ensure that all desired values are assigned through inspector.
 Now I just use MustBeAssigned. 
 
@@ -360,7 +360,7 @@ originally made to fix [serialized properties naming issue](https://forum.unity.
 
 -------
 
-### ReadOnly:
+### ReadOnly
 Disallow field edit in Inspector. <br />
 Might also work just like [ConditionalAttribute](https://github.com/Deadcows/MyBox/wiki/Attributes#conditionalfield) to make field disabled, based on some other field value.
 
@@ -408,7 +408,7 @@ Also with the third parameter you can specify [RegexOprions](https://docs.micros
 
 -------
 
-### RequireTag and RequireLayer:
+### RequireTag and RequireLayer
 ```c#
 [RequireLayer("Interactive")]
 [RequireTag("Acquirable")]
@@ -436,7 +436,7 @@ _Consider to use [SceneReference type](https://github.com/Deadcows/MyBox/wiki/Ty
 
 -------
 
-### SearchableEnum:
+### SearchableEnum
 by incredible [Ryan Hipple](https://github.com/roboryantron/UnityEditorJunkie)
 
 ![SearchableEnum Example][SearchableEnum]
@@ -445,7 +445,7 @@ by incredible [Ryan Hipple](https://github.com/roboryantron/UnityEditorJunkie)
 
 -------
 
-### Separator:
+### Separator
 Decorative separator. May be with or without title
 
 ![Separator Example][Separator]
