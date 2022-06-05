@@ -233,7 +233,8 @@ Set displayScriptField to false (by default it's true) to hide property field on
 
 ### Foldout
 [Official repo](https://github.com/PixeyeHQ/InspectorFoldoutGroup)<br />
-Put attribute before variable and you are done !
+
+Put attribute before variable and you are done!
 
 ```c#
 public class Player : MonoBehaviour
@@ -261,6 +262,8 @@ public class Player : MonoBehaviour
 ```
 
 ![](https://camo.githubusercontent.com/a182619dd043236ac41e00d7e8dcbcc454048f0a/68747470733a2f2f692e6779617a6f2e636f6d2f32636535303065363366643630346465383039386165636532666133353466612e706e67)
+
+**_Note, that Foldout need to be part of MonoBehaviour or ScriptableObject, it is not intended to work in Serializable classes_**
 
 Thanks to PixeyeHQ for this attribute! 🤓
 
