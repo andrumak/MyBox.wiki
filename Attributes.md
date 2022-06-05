@@ -23,6 +23,11 @@
 
 -------
 
+Note, that in most of the cases attribute stacking is not supported **yet**. <br />
+You may try to mix several attributes on the same field and check if it's working, but further work is required to fully support this feature.
+
+-------
+
 ### AutoProperty
 Automatically assign property on Scene Save event (works best with [AutoSave Feature!](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#cleanup-empty-directories-and-autosave-features-and-some-hotkeys))<br />
 When used in Prefabs will be checked on Prefab Stage Opened and Saved<br />
