@@ -2,7 +2,7 @@
 **[AssetPressetPreprocessor](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#assetpressetpreprocessor)** — Conditionally apply Presets to your assets on import<br />
 **[TimeTest](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#timetest)** — Measure performance with simple api<br />
 **[IPrepare](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#iprepare)** — Easy way to replace caching, calculations and asserts from playmode<br />
-**[Features](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#cleanup-empty-directories-and-autosave-features-and-some-hotkeys)** — Cleanup Empty Directories, AutoSave featur, Hotkeys<br />
+**[Features](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#cleanup-empty-directories-and-autosave-features-and-some-hotkeys)** — Cleanup Empty Directories, AutoSave feature, Hotkeys<br />
 **[UnityEvent Inspector](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#reworked-unityevent-inspector)** — Allows you to fold and reorder event subscribers<br />
 
 --------
@@ -81,11 +81,14 @@ using (new TimeTest("Massive parenting"))
 
 **AutoSave** will save your scenes on Playmode. You'll be glad it's on, especially if Unity will crash a few times in a row
 
-**Toggle Inspector Lock** hotkey [Alt+Q] is with me for years. I don't know how I'd survive without it. It is SOOO EXHAUSTING to toggle inspector lock manually :weary:
-
-Both features located in "Tools/MyBox/" menu and may be disabled (enabled by default)
+Features may be enabled or disabled via MyBox Window located in _"Tools/MyBox/MyBox Window"_ or via _"Tools/MyBox"_ menu items
 
 ![Features](https://habrastorage.org/webt/i7/v-/fx/i7v-fx8faf8knyeu9mjniczjasm.gif)
+
+**Toggle Inspector Lock** hotkey [Alt+Q]
+
+**Toggle Inspector Debug** hotkey [Alt+D]
+
 
 ------
 
