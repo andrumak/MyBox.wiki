@@ -30,7 +30,7 @@ The next time you open your IDE, Intellisense will show you comments for MyBox's
 ...or simply put MyBox folder downloaded from git somewhere under your Assets folder 🤨<br />
 
 ### MyBox settings
-In MyBox Window you can find some settings.<br>
+In MyBox Window you can find some settings, like [Cleanup Empty Directories](https://github.com/Deadcows/MyBox/wiki/Features#cleanup-empty-directories) or [Autosave on Playmode](https://github.com/Deadcows/MyBox/wiki/Features#save-scene-on-playmode).<br>
 Most options are toggled off by default, to eliminate confusion and possible performance issues.<br>
 The window located in `Tools/MyBox/MyBoxWindow`.<br>
 ![image](https://github.com/Deadcows/MyBox/assets/969858/f2c3b3c7-9a15-45a3-94bb-30890578a78e)
