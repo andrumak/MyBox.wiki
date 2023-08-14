@@ -28,3 +28,8 @@ The next time you open your IDE, Intellisense will show you comments for MyBox's
 
 <br /><br />
 ...or simply put MyBox folder downloaded from git somewhere under your Assets folder 🤨<br />
+
+### MyBox settings
+In MyBox Window you can find some settings. Most are toggled off by default, to eliminate confusion and possible performance issues.<br>
+The window located in `Tools/MyBox/MyBoxWindow`.<br>
+![image](https://github.com/Deadcows/MyBox/assets/969858/f2c3b3c7-9a15-45a3-94bb-30890578a78e)
