@@ -75,26 +75,19 @@ using (new TimeTest("Massive parenting"))
 
 ------
 
-## Cleanup Empty Directories and AutoSave features and some Hotkeys
+## Cleanup Empty Directories and AutoSave features
 
-**Cleanup** feature will remove empty folders on save. No more pesky .meta files for empty folders in your vcs :raised_hands:
+
 
 **AutoSave** will save your scenes on Playmode. You'll be glad it's on, especially if Unity will crash a few times in a row
 
 Features may be enabled or disabled via MyBox Window located in _"Tools/MyBox/MyBox Window"_ or via _"Tools/MyBox"_ menu items
 
-![Features](https://habrastorage.org/webt/i7/v-/fx/i7v-fx8faf8knyeu9mjniczjasm.gif)
-
-**Toggle Inspector Lock** hotkey [Alt+Q]
-
-**Toggle Inspector Debug** hotkey [Alt+D]
-
-
 ------
 
 ## IPrepare
-
-#### _tldr; bool Prepare() is called on MonoBehaviours every time you enter playmode and marks component dirty + saves the scene if method returns true;_
+_[Enable in Settings](https://github.com/Deadcows/MyBox/wiki/Installation#mybox-settings)_<br>
+**tldr: implement IPrepare on Monobehaviour, `bool Prepare()` method will be called every time you hit Play. Return `true` and component will be marked  dirty, scene will be saved. This way you will keep your heavy calculations out of the build**
 
 
 IPrepare is a way to cache some things and perform calculations on Edit time, not Play time.<br />
