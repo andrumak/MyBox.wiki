@@ -445,6 +445,25 @@ _Consider to use [SceneReference type](https://github.com/Deadcows/MyBox/wiki/Ty
 ### SearchableEnum
 by incredible [Ryan Hipple](https://github.com/roboryantron/UnityEditorJunkie)
 
+```c#
+[SearchableEnum]
+public KeyCode SearchableKeyCode;
+```
+
+Also, if you want to make your enum to be searchable by default you can utilize **SearchableEnumDrawer** by making [PropertyDrawer](https://docs.unity3d.com/ScriptReference/PropertyDrawer.html):
+```c#
+public enum TestEnum {A, B, C, D}
+
+// Put CustomDrawer in Editor folder or wrap with ifdef
+#if UNITY_EDITOR
+[UnityEditor.CustomPropertyDrawer(typeof(TestEnum))] 
+public class TestEnumDrawer : MyBox.EditorTools.SearchableEnumDrawer {}
+#endif
+
+// And use it as usual, without [SearchableEnum]
+public TestEnum SearchableField;
+```
+
 ![SearchableEnum Example][SearchableEnum]
 
 [SearchableEnum]: https://user-images.githubusercontent.com/20144789/39614240-5e844c24-4f3c-11e8-998a-e0fbf969ddd4.gif "SearchableEnum Example"
