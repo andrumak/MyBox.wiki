@@ -184,6 +184,34 @@ OptionalMinMax, well, is for optionally set min and max float values
 
 ------
 
+### PlayerPrefs and EditorPrefs wrappers
+You can use PlayerPrefsBool/Float/Int/String/Vector/VectorInt<br>
+In Editor – EditorPrefsBool/Float/Int/String/Vector3
+
+It is possible to assign Prefs Key in declaration or in a constructor<br>
+Also, you may set the default value
+
+```
+// To assign Prefs Key in declaration use "WithKey" method:
+public static readonly EditorPrefsBool SteamEnabledInEditor = EditorPrefsBool.WithKey("EditorSteamEnabled");
+...
+SteamEnabledInEditor.Value = !SteamEnabledInEditor.Value;
+```
+
+```
+private PlayerPrefsVector2Int ScreenResolutionPref;
+
+void Awake() {
+    ScreenResolutionPref = 
+        new PlayerPrefsVector2Int("Settings_ScreenResolution", new Vector2Int(Screen.width, Screen.height));
+}
+...
+ScreenResolutionPref.Value = new Vector2Int(Screen.width, Screen.height);
+```
+
+------
+
+
 ### Reorderable Collections
 Reorderable and ReorderableList base types allow you to create reorderable collections.<br />
 Create your own with one line of code: <br />
