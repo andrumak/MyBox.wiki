@@ -19,16 +19,17 @@
 **[SearchableEnum](https://github.com/Deadcows/MyBox/wiki/Attributes#searchableenum)** — Nice UI for enums with lots of elements<br />
 **[Separator](https://github.com/Deadcows/MyBox/wiki/Attributes#separator)** — Draw separator with or without title<br />
 
--------
 
-Note, that in most of the cases attribute stacking is not supported **yet**. <br />
-You may try to mix several attributes on the same field and check if it's working, but further work is required to fully support this feature.
+> Note, that in most of the cases attribute stacking is not supported **yet**.<br>
+> You may try to mix several attributes on the same field and check if it's working, but further work is required to fully support this feature.
 
 -------
 
 ### AutoProperty
 Automatically assign property on Scene Save event (works best with [AutoSave Feature!](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#cleanup-empty-directories-and-autosave-features-and-some-hotkeys))<br />
 When used in Prefabs will be checked on Prefab Stage Opened and Saved<br />
+It can be used with ScriptableObjects, but **[you need to enable this feature](https://github.com/Deadcows/MyBox/wiki/Installation#mybox-settings)** in Settings.<br>
+
 Bind and cache components and arrays of components.<br />
 Allows to save some code time and gain bits of performance with absence of GetComponent calls<br />
 You'll get error message if there is no matching components.<br />
@@ -55,6 +56,16 @@ Another use-case for this attribute:
 ```c#
 // Automatically updated collection of types on the scene, how cool is that 😁?
 [AutoProperty(AutoPropertyMode.Scene)] public Camera[] AllCamerasOnScene;
+```
+
+<br> 
+You can use the predicate method to filter out the lookup.<br>
+Pass the name of the method as the second parameter and the type of the class with the method as a third: 
+
+```c#
+[AutoProperty(AutoPropertyMode.Asset, nameof(EventPredicate), typeof(TestScript))]
+public EventSO[] Events; // There are EventA, EventB, EventC in the project, only EventA and EventC are assigned.
+public static bool EventPredicate(UnityEngine.Object obj) => obj.name != "EventB";
 ```
 
 -------
