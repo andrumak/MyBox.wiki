@@ -162,7 +162,7 @@ public AIState State = AIState.None;
 [ConditionalField(nameof(State), false, AIState.Walk, AIState.Run)] public float Speed;
 ```
 
-### ConditionalField with Arrays
+#### ConditionalField with Arrays
 There is a natural limitation in Unity preventing usage of attribute drawers (such as ConditionalField) on arrays. <br />
 To handle such cases [CollectionWrapper](https://github.com/Deadcows/MyBox/blob/master/Types/CollectionWrapper.cs) was made. <br />
 
@@ -182,6 +182,24 @@ public class GOCollection : CollectionWrapper<GameObject> {}
 ```c#
 [ConditionalField(nameof(ShowWrappedCollection))]
 public CollectionWrapper<GameObject> WrappedCollection;
+```
+
+#### ConditionalField with Multiple Conditions
+As it is not supported at the moment to use several ConditionalField attributes on the same field, you can utilize this overloads, to specify several conditions:
+
+```c#
+public enum Test {C, D, E}
+public bool A;
+public bool B;
+public Test T;
+
+[ConditionalField(nameof(A))]  public string IsA;
+[ConditionalField(nameof(B), true)]  public string NotB;
+[ConditionalField(nameof(A), nameof(B))]  public string AandB;
+[ConditionalField(new []{nameof(A), nameof(B)}, new []{true})]   public string NotAandB;
+[ConditionalField(new []{nameof(A), nameof(B)}, new []{false, true})]  public string AnotB;
+[ConditionalField(new []{nameof(A), nameof(B)}, new []{true, true})]  public string NotAandNotB;
+[ConditionalField(new[] { nameof(T), nameof(A), nameof(B) }, new[] { false, true, true }, Test.C )]  public string NotAandNotBButC;
 ```
 
 -------
