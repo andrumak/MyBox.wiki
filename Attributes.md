@@ -37,7 +37,7 @@ Several modes are supported: </br>
 * AutoPropertyMode.Children is default, similar to GetComponentsInChildren()
 * AutoPropertyMode.Parent — similar to GetComponentsInParent()
 * AutoPropertyMode.Scene — similar to Object.FindObjectsOfType()
-* AutoPropertyMode.Asset will search for this asset type in Assets folder
+* AutoPropertyMode.Asset will search for this asset type in Assets folder (won't work if disabled in settings)
 * AutoPropertyMode.Any works as "Scene + Asset" modes
 
 ```c#
