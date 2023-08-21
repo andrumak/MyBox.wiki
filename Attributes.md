@@ -298,40 +298,33 @@ Set displayScriptField to false (by default it's true) to hide property field on
 -------
 
 ### Foldout
-[Official repo](https://github.com/PixeyeHQ/InspectorFoldoutGroup)<br />
 
-Put attribute before variable and you are done!
-
-```c#
-public class Player : MonoBehaviour
-{
-    [Foldout("Setup")] public Transform selfTransform;
-    [Foldout("Data")] public int HP;
-    [Foldout("Data")] public int AT;
-}
-```
-
-You don't need to write [Foldout] attribute each time! Instead, you can add "true" bool check after naming to put all properties to the specified group:
+Group the fields in the inspector. <br>
+Optionally, add "true" as a second parameter to group further fields in the same foldout:<br>
 
 ```c#
 public class Player : MonoBehaviour
 {
-    [Foldout("DATA OBJECT", true)] 
-    public int hp;
-    public int attack = 20;
-    [SerializeField]
-    private GameObject self;
-	
-    [Foldout("DATA ATTACK")] 
-    public int AT;
+    [Foldout("Health Settings", true)] 
+    public int HP;
+    public int Defence;
+
+    [Foldout("Attack Settings")] 
+    public int Damage;
+    [Foldout("Attack Settings")] 
+    public int Piercing;
+    [Foldout("Attack Settings")] 
+    public float CriticalMultiplier;
+
+    public string DisplayName;
 }
 ```
 
-![](https://camo.githubusercontent.com/a182619dd043236ac41e00d7e8dcbcc454048f0a/68747470733a2f2f692e6779617a6f2e636f6d2f32636535303065363366643630346465383039386165636532666133353466612e706e67)
+![image](https://github.com/Deadcows/MyBox/assets/969858/2e6f690c-cc83-42fc-a04b-ca835ad7d693)
 
 **_Note, that Foldout need to be part of MonoBehaviour or ScriptableObject, it is not intended to work in Serializable classes_**
 
-Thanks to PixeyeHQ for this attribute! 🤓
+Thanks to PixeyeHQ for this attribute! 🤓 [Official repo](https://github.com/PixeyeHQ/InspectorFoldoutGroup)
 
 -------
 
