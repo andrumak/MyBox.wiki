@@ -180,6 +180,22 @@ public AIState State = AIState.None;
 [ConditionalField(nameof(State), false, AIState.Walk, AIState.Run)] public float Speed;
 ```
 
+#### ConditionalField with predicate method
+Alternatively, instead of using the values of other fields as conditions, you may use the predicate method for more complex scenarios: <br>
+
+```c#
+public int Value;
+[ConditionalField(true, nameof(Predicate))] public string ValueIsEven;
+private bool Predicate() => Value % 2 == 0;
+
+// Example with inverse
+public int Age;
+[ConditionalField(true, nameof(IsChild))]
+public bool HomeworkIsDone;
+[ConditionalField(true, nameof(IsChild), true)]
+public bool JobTaskIsDone;
+```
+
 #### ConditionalField with Arrays
 There is a natural limitation in Unity preventing usage of attribute drawers (such as ConditionalField) on arrays. <br />
 To handle such cases [CollectionWrapper](https://github.com/Deadcows/MyBox/blob/master/Types/CollectionWrapper.cs) was made. <br />
