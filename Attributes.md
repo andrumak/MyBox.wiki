@@ -520,7 +520,7 @@ public TestEnum SearchableField;
 -------
 
 ### Separator
-Decorative separator. May be with or without title
+Decorative separator. May be with or without the title
 
 ![Separator Example][Separator]
 
