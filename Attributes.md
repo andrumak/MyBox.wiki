@@ -74,7 +74,6 @@ public static bool EventPredicate(UnityEngine.Object obj) => obj.name != "EventB
 You may apply this attribute to any method and it will appear in inspector as a button. <br />
 If this method returns anything, the result will be logged to the console.<br>
 By default the button drawn in the bottom of the inspector, but you can change this with the first parameter. <br>
-Also, it is possible to draw the button conditionally. Check [ConditionalField](https://github.com/Deadcows/MyBox/wiki/Attributes#conditionalfield) examples. The only difference is the additional first "DrawOrder" parameter.<br>
 
 ```c#
 public Collider[] Colliders;
@@ -89,6 +88,24 @@ private string CollectColliders()
 ![ButtonAttribute Example][ButtonAttribute]
 
 [ButtonAttribute]: https://habrastorage.org/webt/65/5p/it/655pit_y1cjrg9umxlxuxj5g03c.gif "ButtonAttribute Example"
+
+#### ButtonMethod with conditions
+
+It is possible to draw the button conditionally. Check [ConditionalField](https://github.com/Deadcows/MyBox/wiki/Attributes#conditionalfield) examples. The only difference is the additional first "DrawOrder" parameter:<br>
+
+```c#
+[MustBeAssigned] public Transform ChildTransform;
+
+// Button shown when ChildTransform is null
+[ButtonMethod(ButtonMethodDrawOrder.BeforeInspector, nameof(TargetStack), true), UsedImplicitly]
+private void CreateChild()
+{
+    var choldGO = new GameObject(name + " Child Object");
+    choldGO.transform.SetParent(transform);
+    choldGO.transform.localPosition = Vector3.zero;
+    ChildTransform = choldGO.transform;
+}
+```
 
 -------
 
