@@ -441,13 +441,15 @@ _only works on objects present on scene initially, won't work on objects instant
 -------
 
 ### Scene 
-by [Anton](https://github.com/antontidev)
+Use with a string to display a popup of scenes, that listed in BuildSettings
 
 ```c#
 [Scene]
 public string SceneA;
 ```
-![](https://habrastorage.org/webt/eo/eq/rg/eoeqrgmjrpqep-i3v8kfkvub5-y.png)
+
+![image](https://github.com/Deadcows/MyBox/assets/969858/2f62b822-1b21-48ca-960f-9a9579b59d13)
+
 
 _Consider to use [SceneReference type](https://github.com/Deadcows/MyBox/wiki/Types#scenereference) instead as it keeps scene reference if Scene is renamed_
 
