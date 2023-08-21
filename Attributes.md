@@ -71,19 +71,20 @@ public static bool EventPredicate(UnityEngine.Object obj) => obj.name != "EventB
 -------
 
 ### ButtonMethod
-You may apply this attribute to any method and this will appear in inspector as a button. <br />
-If this method returns anything, result will be logged.
+You may apply this attribute to any method and it will appear in inspector as a button. <br />
+If this method returns anything, the result will be logged to the console.<br>
+By default the button drawn in the bottom of the inspector, but you can change this with the first parameter. <br>
+Also, it is possible to draw the button conditionally. Check [ConditionalField](https://github.com/Deadcows/MyBox/wiki/Attributes#conditionalfield) examples. The only difference is the additional first "DrawOrder" parameter.<br>
+
 ```c#
 public Collider[] Colliders;
 
-#if UNITY_EDITOR // conditional compilation is not mandatory
 [ButtonMethod]
 private string CollectColliders()
 {
     Colliders = FindObjectsOfType<Collider>();
     return Colliders.Length + " Colliders found on scene, cached";
 }
-#endif
 ```
 ![ButtonAttribute Example][ButtonAttribute]
 
