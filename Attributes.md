@@ -9,6 +9,7 @@
 **[InitializationField](https://github.com/Deadcows/MyBox/wiki/Attributes#initializationfield)** — Field that is not editable in playmode<br />
 **[Tag, Layer, SpriteLayer](https://github.com/Deadcows/MyBox/wiki/Attributes#tag-layer-spritelayer)** — Dropdown with Tags, Layers or SpriteLayers<br />
 **[MinMaxRange, RangedFloat and RangedInt](https://github.com/Deadcows/MyBox/wiki/Attributes#minmaxrange-rangedfloat-and-rangedint)** — Ranged sliders<br />
+**[RangeVector](https://github.com/Deadcows/MyBox/wiki/Attributes#)** — Limit Vector values set in inspector to a specified range<br />
 **[MaxValue, MinValue and PositiveValueOnly](https://github.com/Deadcows/MyBox/wiki/Attributes#maxvalue-minvalue-and-positivevalueonly)** — Validation for numbers and vectors<br />
 **[MustBeAssigned](https://github.com/Deadcows/MyBox/wiki/Attributes#mustbeassigned)** — Automatically checks if field is assigned<br />
 **[OverrideLabel](https://github.com/Deadcows/MyBox/wiki/Attributes#overridelabel)** — Change visible in Inspector field name<br />
@@ -373,6 +374,18 @@ public class RandomisedHealth : MonoBehaviour
 ![MinMaxRange Example][MinMaxRange]
 
 [MinMaxRange]: http://deadcow.ru/MyBox/MinMaxRange.gif "MinMaxRange Example"
+
+-------
+
+### RangeVector
+
+Limit Vector values set in inspector to a specified range.<br>
+Works with Vector2/3 and with VectorInt versions. <br>
+
+```c#
+[RangeVector(new float[] { -1, -2 }, new float[] { 2, 1 })]
+public Vector2 RangedFloat;
+```
 
 -------
 
