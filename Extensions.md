@@ -9,15 +9,16 @@ In the meantime, you can enable Intellisense to display self-documentation of th
 
 #### Cast, Is, As – Check, Cast of Convert source object to a different type
 ```
-1f.Cast<int>().InRange(someRangedInt) .. instead of ((int)1f).InRange(someRangedInt)
 if (!enemy.Is<BossEnemy>()) .. instead of if (!(enemy is BossEnemy))
+
+// Works with IConvertible types
+1f.Cast<int>().InRange(someRangedInt) .. instead of ((int)1f).InRange(someRangedInt)
 
 // As is exception-safe, instead of InvalidCastException it will return null
 enemy.As<BossEnemy>()?.Pipe(b => { /* continue interacting with boss */ });
 ```
 
 #### Pipe and PipeKeep – Take an object and pass it as an argument to a function
-
 ```
 // Flow-style functions call
 Func1(originalArgument).Pipe(Func2).Pipe(Func3).Pipe(Func4);
