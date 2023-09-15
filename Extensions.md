@@ -6,6 +6,7 @@ In the meantime, you can enable Intellisense to display self-documentation of th
 
 
 ### MyAlgorithms
+[Source](https://github.com/Deadcows/MyBox/blob/master/Extensions/MyAlgorithms.cs)<br>
 Some sugary extensions for functional-style code
 
 #### Cast, Is, As – Check, Cast of Convert source object to a different type
