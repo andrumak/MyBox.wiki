@@ -5,21 +5,31 @@ I will fill this page someday...
 In the meantime, you can enable Intellisense to display self-documentation of these methods by following these steps: In Unity Editor, open Edit > Preferences > External Tools and enable "Generate .csproj files for" Registry packages and Git packages, then click "Regenerate project files". The next time you open Visual Studio, Intellisense will show you comments for MyBox's extension methods.
 
 
-### MyAlgorithms
+### MyAlgorithms – some sugary extensions for functional-style code
 
-#### T Cast<T>(this IConvertible source) – Convert source object to a different type
+#### Cast, Is, As – Check, Cast of Convert source object to a different type
+```
+1f.Cast<int>().InRange(someRangedInt) .. instead of ((int)1f).InRange(someRangedInt)
+if (!enemy.Is<BossEnemy>()) .. instead of if (!(enemy is BossEnemy))
 
-#### bool Is<T>(this object source) – Check if the object is a particular type
+// As is exception-safe, instead of InvalidCastException it will return null
+enemy.As<BossEnemy>()?.Pipe(b => { /* continue interacting with boss */ });
+```
 
-#### T As<T>(this object source) – Cast object to a different type, exception safe
+#### Pipe and PipeKeep – Take an object and pass it as an argument to a function
 
-#### T Pipe<T>(this T argument, Action<T> action) – Take an object and pass it as an argument to a function
+```
+// Flow-style functions call
+Func1(originalArgument).Pipe(Func2).Pipe(Func3).Pipe(Func4);
+//Instead of 
+Func4(Func3(Func2(Func1(originalArgument))));
 
-#### TResult Pipe<T, TResult>(this T argument, Func<T, TResult> function) – Take an object and pass it as an argument to a function
+// With null check - call InitializeCheckpoint(Checkpoint c) if Checkpoint is found
+GetComponentInChildren<Checkpoint>()?.Pipe(InitializeCheckpoint);
 
-#### T PipeKeep<T, TResult>(this T argument, Func<T, TResult> function) – Take an object, pass it as an argument to a function, return the object
-
-#### UnityEvent Once(this UnityEvent source, UnityAction action) – Adds a listener that executes only once to the UnityEvent
-Also for different UnityEvents with up to 4 arguments (`UnityEvent<T0, T1, T2, T3>`)
+// And with PipeKeep:
+var initializedCheckpoint = GetComponentInChildren<Checkpoint>()?.Pipe(InitializeCheckpoint);
+```
 
 ---
+
