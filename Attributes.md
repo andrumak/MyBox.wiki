@@ -51,6 +51,8 @@ Several modes are supported: </br>
 ![](https://habrastorage.org/webt/ku/a5/gd/kua5gdgcw-brlzu4q_oythqjcdk.gif)<br />
 ![](https://habrastorage.org/webt/1t/ln/zs/1tlnzs6sxoejqx39flqd_zpvrhk.png)
 
+_You can disable the error message by specifying `allowEmpty` parameter_
+
 <br />
 Another use-case for this attribute:
 
