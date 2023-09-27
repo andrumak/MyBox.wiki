@@ -259,13 +259,43 @@ public class PresetLayers
 -------
 
 ### DefinedValues
-```c#
-[DefinedValues(1, 3, 5)]
-public int AgentHeight;
-```
-![DefinedValues Example][DefinedValues]
 
-[DefinedValues]: http://deadcow.ru/MyBox/DefinedValues.gif "DefinedValues Example"
+This attribute allows to display the dropdown of predefined values.<br>
+
+You can just pass a bunch of predefined values:
+```c#
+[DefinedValues("Hello", "World")] 
+public string IsItHelloOrWorld;
+
+[DefinedValues(.5f, 1f, 1.5f, 2f)] 
+public float SimpleFloatDropdown;
+```
+
+You can show custom text instead of actual values in the dropdown.<br>
+To do so, as the first parameter ("withLabels") you should specify "true" and pass a string after every value: <br>
+```c#
+[DefinedValues(true, 
+    -1, "Left", 0, "Undefined", 1, "Right")]
+public int DefaultLookDirection;
+```
+
+But the most interesting part is the ability to use the method that will return an array of predefined values!<br>
+
+```c#
+[DefinedValues(nameof(StringTest))] public string StringSelection;
+
+[DefinedValues(nameof(TransformTest))] public Transform ChildReference;
+
+private string[] StringTest() => new[] { "A", "B", "C" };
+
+private Transform[] TransformTest()
+{
+	var childs = transform.GetChilds();
+	childs.Insert(0, null);
+	return childs.ToArray();
+}
+```
+![image](https://github.com/Deadcows/MyBox/assets/969858/71a6de17-abc0-4a6a-b8ce-69e60566e3b4)
 
 -------
 
