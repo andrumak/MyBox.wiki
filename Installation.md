@@ -33,5 +33,9 @@ The next time you open your IDE, Intellisense will show you comments for MyBox's
 In MyBox Window you can find some settings, like [Cleanup Empty Directories](https://github.com/Deadcows/MyBox/wiki/Features#cleanup-empty-directories) or [Autosave on Playmode](https://github.com/Deadcows/MyBox/wiki/Features#save-scene-on-playmode).<br>
 Most options are toggled off by default, to eliminate confusion and possible performance issues.<br>
 The window is located in `Tools/MyBox/MyBoxWindow`.<br>
-For compatibility with other libraries that rely on UnityEngine.Object custom drawer, disable the "Inspector override" option. It is required for [[ButtonMethod]](https://github.com/Deadcows/MyBox/wiki/Attributes#buttonmethod) and [[Foldout]](https://github.com/Deadcows/MyBox/wiki/Attributes#foldout) attributes to work though.<br>
+
 ![image](https://github.com/Deadcows/MyBox/assets/969858/2a352f23-a626-49cb-9fb5-8a9d8a43c6cf)
+
+#### Compatibility with other libraries
+For compatibility with other libraries that rely on UnityEngine.Object custom drawer, disable the "Inspector override" option. <br>
+It is required for [[ButtonMethod]](https://github.com/Deadcows/MyBox/wiki/Attributes#buttonmethod) and [[Foldout]](https://github.com/Deadcows/MyBox/wiki/Attributes#foldout) attributes to work though.<br>
