@@ -439,7 +439,7 @@ public float ChaseSpeed;
 
 ### MustBeAssigned
 Previously I used a lot of Debug.Assert() in Awake to ensure that all desired values are assigned through inspector.
-Now I just use MustBeAssigned. 
+Now I just use MustBeAssigned. <br>
 It can be used with ScriptableObjects as well, but **[you need to enable this feature](https://github.com/Deadcows/MyBox/wiki/Installation#so-processing--enable-project-scan-for-mustbeassigned-and-autoproperty-to-work-with-scriptableobjects)** in Settings.<br>
 
 It triggers on value types with default values, null refs, empty arrays and strings
