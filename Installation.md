@@ -36,6 +36,9 @@ The window is located in `Tools/MyBox/MyBoxWindow`.<br>
 
 ![image](https://github.com/Deadcows/MyBox/assets/969858/2a352f23-a626-49cb-9fb5-8a9d8a43c6cf)
 
+#### SO Processing – enable project scan for MustBeAssigned and AutoProperty to work with ScriptableObjects
+By default this option is turned off, as it adds extra time before Playmode and Save to scan the Assets for SO that implement those attributes.
+
 #### Compatibility with Odin Inspector and other libraries
 MyBox will detect installed Odin Inspector and will disable **"Inspector override"** automatically. It is also will toggle off ReadOnlyAttribute and some other incompatible things. <br>
 For compatibility with other libraries that rely on UnityEngine.Object custom drawer, disable the **"Inspector override"** option. <br>
