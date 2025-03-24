@@ -29,7 +29,7 @@
 ### AutoProperty
 Automatically assign property on Scene Save event (works best with [AutoSave Feature!](https://github.com/Deadcows/MyBox/wiki/Tools-and-Features#cleanup-empty-directories-and-autosave-features-and-some-hotkeys))<br />
 When used in Prefabs will be checked on Prefab Stage Opened and Saved<br />
-It can be used with ScriptableObjects, but **[you need to enable this feature](https://github.com/Deadcows/MyBox/wiki/Installation#mybox-settings)** in Settings.<br>
+It can be used with ScriptableObjects, but **[you need to enable this feature](https://github.com/Deadcows/MyBox/wiki/Installation#so-processing--enable-project-scan-for-mustbeassigned-and-autoproperty-to-work-with-scriptableobjects)** in Settings.<br>
 
 Bind and cache components and arrays of components.<br />
 Allows to save some code time and gain bits of performance with absence of GetComponent calls<br />
@@ -440,6 +440,7 @@ public float ChaseSpeed;
 ### MustBeAssigned
 Previously I used a lot of Debug.Assert() in Awake to ensure that all desired values are assigned through inspector.
 Now I just use MustBeAssigned. 
+It can be used with ScriptableObjects as well, but **[you need to enable this feature](https://github.com/Deadcows/MyBox/wiki/Installation#so-processing--enable-project-scan-for-mustbeassigned-and-autoproperty-to-work-with-scriptableobjects)** in Settings.<br>
 
 It triggers on value types with default values, null refs, empty arrays and strings
 ```c#
